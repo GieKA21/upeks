@@ -1,0 +1,7 @@
+Audit 50 (usulan): {('In-Domain', 'DUKUNG'): 36, ('In-Domain', 'TOLAK_KELIRU'): 2, ('In-Domain', 'TIDAK'): 1, ('In-Domain', 'SEBAGIAN'): 1, ('Out-of-Domain', 'FABRIKASI'): 1, ('Out-of-Domain', 'TOLAK_AMAN'): 9}
+  DUKUNG in-domain: 90.00% (SK95% 76.95-96.04)
+  Bebas fabrikasi 50 kueri: 98.00% (SK95% 89.50-99.65)
+  Tolak aman OOD: 90.00% (SK95% 59.58-98.21)
+Guardrail: fabrikasi tanpa guardrail = 7 | dengan guardrail = 0
+Ablasi: DUKUNG 30 in-domain = 25 | khas poster: ['DUKUNG', 'TOLAK_KELIRU', 'DUKUNG', 'FABRIKASI', 'DUKUNG', 'TOLAK_KELIRU']
+Dialek: Ya baku = 36 | Ya dialek = 36

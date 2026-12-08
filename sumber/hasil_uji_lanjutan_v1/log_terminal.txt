@@ -1,0 +1,21 @@
+﻿[guardrail] menjalankan 16 kueri; kasus_41 diulang 5 kali
+python.exe : C:\Users\ASUS TUF\vdu\sumber\rag_engine.py:58: LangChainDeprecationWarning: The class `Chroma` was 
+deprecated in LangChain 0.2.9 and will be removed in 1.0. An updated version of the class exists in the 
+`langchain-chroma package and should be used instead. To use it run `pip install -U `langchain-chroma` and import as 
+`from `langchain_chroma import Chroma``.
+At line:3 char:1
++ & "D:\insyallah  S.KOM\skripsi_asisten_cerdas - Copy\env\Scripts\pyth ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\ASUS T...mport Chroma``.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  return Chroma(
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_uji_lanjutan\uji_guardrail.csv
+[ablasi] dokumen PDF yang dikeluarkan: ['doc-7f34b08e']
+  Profil Perusahaan                          n=10 MRR_tanpa_PDF=0.7833 Top1=6
+  Tarif Iklan dan Berlangganan               n=10 MRR_tanpa_PDF=1.0000 Top1=10
+  Persyaratan Administrasi dan Pemasangan    n=10 MRR_tanpa_PDF=0.9250 Top1=9
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_uji_lanjutan\uji_ablasi_tanpa_pdf.csv
+[dialek] menjalankan 40 pasang kueri
+  peringkat target identik pada 33/40 pasangan
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_uji_lanjutan\uji_pasangan_dialek.csv

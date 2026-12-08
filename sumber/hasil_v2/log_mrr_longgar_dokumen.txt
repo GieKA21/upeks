@@ -1,0 +1,5 @@
+P1   MRR longgar (dokumen) = 0.9500
+P2   MRR longgar (dokumen) = 1.0000
+P3   MRR longgar (dokumen) = 1.0000
+PDF  MRR longgar (dokumen) = 0.9500
+TOTAL 40: MRR longgar (dokumen) = 0.9750 | top1 = 38

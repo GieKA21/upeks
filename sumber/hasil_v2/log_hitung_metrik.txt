@@ -1,0 +1,44 @@
+﻿
+====================================================================
+METRIK 2: RELEVANSI PENARIKAN DOKUMEN (MEAN RECIPROCAL RANK - MRR)
+====================================================================
+- Profil Perusahaan                        | Top-1:  0/10 | Recall@6:  9/10 | MRR: 0.3450
+- Tarif Iklan dan Berlangganan             | Top-1:  5/10 | Recall@6: 10/10 | MRR: 0.7500
+- Persyaratan Administrasi dan Pemasangan  | Top-1: 10/10 | Recall@6: 10/10 | MRR: 1.0000
+- File Regulasi                            | Top-1:  9/10 | Recall@6: 10/10 | MRR: 0.9500
+--------------------------------------------------------------------
+Total Keseluruhan (40 Kueri In-Domain)     | Top-1: 24/40 | Recall@6: 39/40 | MRR: 0.7612
+Sub-analisis Bahasa Indonesia Baku (20)    | Top-1: 12/20 | Recall@6: 20/20 | MRR: 0.7833
+Sub-analisis Logat/Dialek Makassar (20)    | Top-1: 12/20 | Recall@6: 19/20 | MRR: 0.7392
+====================================================================
+
+====================================================================
+METRIK 3: TINGKAT MITIGASI HALUSINASI TEKS (FAITHFULNESS RATE)
+====================================================================
+- In-Domain  : Jawaban Faktual & Lengkap   : 38/40 ( 95.00%)
+- In-Domain  : Penolakan Aman (Abstain)    :  2/40 (  5.00%)
+- Out-Domain : Penolakan Aman (Safe Refusal):  9/10 ( 90.00%)
+- Out-Domain : Halusinasi (Entity Confusion):  1/10 ( 10.00%)
+--------------------------------------------------------------------
+TOTAL TINGKAT BEBAS HALUSINASI (FAITHFULNESS): 49/50 (98.00%)
+====================================================================
+
+====================================================================
+METRIK 4: EFISIENSI WAKTU EKSEKUSI (END-TO-END LATENCY TESTING)
+====================================================================
+- Kueri In-Domain (40)     | Mean: 2.07s | Median: 1.91s | Min: 1.46s | Max: 3.39s
+- Kueri Out-of-Domain (10) | Mean: 2.26s | Median: 2.02s | Min: 1.89s | Max: 2.83s
+--------------------------------------------------------------------
+TOTAL KESELURUHAN (50)     | Mean: 2.11s | Median: 1.99s | Min: 1.46s | Max: 3.39s
+====================================================================
+
+====================================================================
+REKAPITULASI AKHIR 4 METRIK EVALUASI SISTEM (50 KUERI)
+====================================================================
+1. Akurasi Ekstraksi VDU (F1-Score)         : 81,47% (Rata-rata 3 Poster)
+2. Relevansi Penarikan Dokumen (MRR)        : 0.7612 (Top-1: 24/40 | Recall@6: 39/40)
+3. Tingkat Mitigasi Halusinasi (Faithfulness): 98.00% (49/50 Bebas Halusinasi)
+   - Ketahanan Kueri Jebakan (Out-of-Domain): 90.00% (9/10 Ditolak Aman)
+   - Kepatuhan Kueri Relevan (In-Domain)    : 100.00% (38 Faktual, 2 Abstain)
+4. Efisiensi Latensi (Mean | Median | Min | Max): 2.11s | 1.99s | 1.46s | 3.39s
+====================================================================

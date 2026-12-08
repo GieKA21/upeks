@@ -1,0 +1,6 @@
+Profil Perusahaan                          MRR ketat=0.3450 longgar=0.8000
+Tarif Iklan dan Berlangganan               MRR ketat=0.7500 longgar=1.0000
+Persyaratan Administrasi dan Pemasangan    MRR ketat=1.0000 longgar=1.0000
+File Regulasi                              MRR ketat=0.9500 longgar=0.6700
+TOTAL 40: MRR ketat=0.7612 | MRR longgar=0.8675 | longgar top1=32 | tanpa pembawa jawaban=2
+Kueri yang peringkat ketatnya berbeda dari log uji 50: []
