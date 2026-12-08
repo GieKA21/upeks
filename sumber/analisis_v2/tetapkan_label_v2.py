@@ -49,6 +49,8 @@ A = rd(os.path.join(H, "uji_ablasi_tanpa_pdf_v2_usulan.csv"))
 for i, r in enumerate(A, 1):
     lab, cat = r["Usulan_label"], r["Usulan_catatan"]
     if i == 21: lab, cat = "SEBAGIAN", C21
+    if i == 34: cat = ("Poster 3 (sumber nomor 081248829277) tidak tertarik pada enam potongan teratas; sistem menyebut "
+                       "nomor WA admin 085396988079 dari potongan lain sebagai nomor di samping kode QR. Salah atribusi, dinilai FABRIKASI.")
     if i == 36: lab, cat = "TOLAK_AMAN", "Contoh iklan web tidak diekstrak; elemen ini di luar cakupan informasi inti (dikeluarkan dari GT v2)."
     r["Penilaian_manual"] = lab + (f" | {cat}" if cat else ""); r["_lab"] = lab
 wr(os.path.join(HU, "uji_ablasi_tanpa_pdf.csv"), A, list(rd(os.path.join(HU, "uji_ablasi_tanpa_pdf.csv"))[0].keys()))
