@@ -7,10 +7,10 @@
     "ground_truth": "data/ground_truth/1_gt.txt",
     "status_indeks": "terindeks",
     "jumlah_chunk": 14,
-    "akurasi_f1": 88.96,
+    "akurasi_f1": 88.69,
     "catatan": "",
     "dibuat": "2026-11-09T21:05:02",
-    "diperbarui": "2026-11-13T23:30:32"
+    "diperbarui": "2026-12-08T19:20:03"
   },
   {
     "id": "doc-2",
@@ -19,11 +19,11 @@
     "berkas": "data/images/2.png",
     "ground_truth": "data/ground_truth/2_gt.txt",
     "status_indeks": "terindeks",
-    "jumlah_chunk": 7,
-    "akurasi_f1": 65.22,
+    "jumlah_chunk": 6,
+    "akurasi_f1": 52.38,
     "catatan": "",
     "dibuat": "2026-11-09T21:05:02",
-    "diperbarui": "2026-11-11T21:42:31"
+    "diperbarui": "2026-12-08T19:20:09"
   },
   {
     "id": "doc-3",
@@ -32,11 +32,11 @@
     "berkas": "data/images/3.png",
     "ground_truth": "data/ground_truth/3_gt.txt",
     "status_indeks": "terindeks",
-    "jumlah_chunk": 7,
-    "akurasi_f1": 90.23,
+    "jumlah_chunk": 6,
+    "akurasi_f1": 97.37,
     "catatan": "",
     "dibuat": "2026-11-09T21:05:02",
-    "diperbarui": "2026-11-11T21:42:43"
+    "diperbarui": "2026-12-08T19:20:21"
   },
   {
     "id": "doc-7f34b08e",
@@ -49,6 +49,6 @@
     "akurasi_f1": null,
     "catatan": "",
     "dibuat": "2026-11-13T23:32:25",
-    "diperbarui": "2026-11-13T23:32:27"
+    "diperbarui": "2026-12-08T19:20:22"
   }
 ]

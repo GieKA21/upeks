@@ -130,7 +130,7 @@ Iklan Umum Rp 36.000 / mm/kolom Rp 45.000 / mm/kolom
 Iklan Mungil Rp 10.000 / mm/kolom Rp 15.000 / mm/kolom 
 Iklan Duka Cita Rp 10.000 / mm/kolom Rp 15.000 / mm/kolom 
 Advertorial / Seremoni Rp 10.000 / mm/kolom Rp 16.000 / mm/kolom 
-Iklan Baris Rp 00.000 / mm/kolom Rp 00.000 / mm/kolom 
+Iklan Baris Rp 10.000 / mm/kolom Rp 13.000 / mm/kolom 
  
 Tarif Distribusi Sirkulasi :  
 1) Harga Langganan Koran: Rp 80.000 / bulan (Dalam Kota Makassar). Luar kota 
