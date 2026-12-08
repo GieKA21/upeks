@@ -1,0 +1,10 @@
+AUDIT {('In-Domain', 'DUKUNG'): 35, ('In-Domain', 'TOLAK_KELIRU'): 2, ('In-Domain', 'TIDAK'): 1, ('In-Domain', 'SEBAGIAN'): 2, ('Out-of-Domain', 'FABRIKASI'): 1, ('Out-of-Domain', 'TOLAK_AMAN'): 9}
+  DUKUNG in-domain: 35/40 = 87,50% (SK Wilson 95% 73,89-94,54)
+  Bebas fabrikasi 50: 49/50 = 98,00% (SK Wilson 95% 89,50-99,65)
+  TOLAK_AMAN OOD: 9/10 = 90,00% (SK Wilson 95% 59,58-98,21)
+GUARDRAIL tanpa: {'FABRIKASI': 7, 'TOLAK_AMAN': 3, 'DUKUNG': 10} | dengan: {'TOLAK_AMAN': 11, 'DUKUNG': 8, 'TIDAK': 1}
+ABLASI 30 in-domain: {'DUKUNG': 24, 'TIDAK': 4, 'TOLAK_KELIRU': 1, 'SEBAGIAN': 1} | khas poster: ['DUKUNG', 'TOLAK_KELIRU', 'DUKUNG', 'FABRIKASI', 'DUKUNG', 'TOLAK_AMAN']
+  DUKUNG 30: 24/30 = 80,00% (SK Wilson 95% 62,69-90,50)
+DIALEK Jawaban_baku_benar {'Ya': 35, 'Tidak': 3, 'Sebagian': 2}
+DIALEK Jawaban_dialek_benar {'Ya': 35, 'Tidak': 3, 'Sebagian': 2}
+  Konsisten baku=dialek: 40 / 40
