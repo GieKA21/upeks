@@ -1,4 +1,4 @@
-﻿
+
 ====================================================================
 METRIK 2: RELEVANSI PENARIKAN DOKUMEN (MEAN RECIPROCAL RANK - MRR)
 ====================================================================
@@ -35,7 +35,7 @@ TOTAL KESELURUHAN (50)     | Mean: 2.11s | Median: 1.99s | Min: 1.46s | Max: 3.3
 ====================================================================
 REKAPITULASI AKHIR 4 METRIK EVALUASI SISTEM (50 KUERI)
 ====================================================================
-1. Akurasi Ekstraksi VDU (F1-Score)         : 81,47% (Rata-rata 3 Poster)
+1. Akurasi Ekstraksi VDU (F1-Score)         : 79,48% (Rata-rata 3 Poster, GT v2)
 2. Relevansi Penarikan Dokumen (MRR)        : 0.7612 (Top-1: 24/40 | Recall@6: 39/40)
 3. Tingkat Mitigasi Halusinasi (Faithfulness): 98.00% (49/50 Bebas Halusinasi)
    - Ketahanan Kueri Jebakan (Out-of-Domain): 90.00% (9/10 Ditolak Aman)

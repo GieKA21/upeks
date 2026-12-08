@@ -176,7 +176,13 @@ def hitung_semua_metrik():
     print("\n" + "=" * 68)
     print("REKAPITULASI AKHIR 4 METRIK EVALUASI SISTEM (50 KUERI)")
     print("=" * 68)
-    print(f"1. Akurasi Ekstraksi VDU (F1-Score)         : 81,47% (Rata-rata 3 Poster)")
+    f1_vdu = None
+    if os.path.exists(os.path.join("hasil_v2", "vdu_f1_ulangan.json")):
+        with open(os.path.join("hasil_v2", "vdu_f1_ulangan.json"), encoding="utf-8") as fj:
+            data_f1 = json.load(fj)
+        f1_vdu = statistics.mean(v["GT_v2"][0] for v in data_f1.values())
+    teks_f1 = f"{f1_vdu:.2f}%".replace(".", ",") if f1_vdu is not None else "lihat evaluasi VDU"
+    print(f"1. Akurasi Ekstraksi VDU (F1-Score)         : {teks_f1} (Rata-rata 3 Poster, GT v2)")
     print(f"2. Relevansi Penarikan Dokumen (MRR)        : {mrr_total:.4f} (Top-1: {top1_total}/40 | Recall@6: {recall_total}/40)")
     print(f"3. Tingkat Mitigasi Halusinasi (Faithfulness): {persen_bebas:.2f}% ({total_bebas_halusinasi}/50 Bebas Halusinasi)")
     print(f"   - Ketahanan Kueri Jebakan (Out-of-Domain): {tolak_ood/10*100:.2f}% ({tolak_ood}/10 Ditolak Aman)")

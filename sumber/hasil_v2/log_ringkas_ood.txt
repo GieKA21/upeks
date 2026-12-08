@@ -1,0 +1,16 @@
+==============================================================================
+AUDIT RESPONS 10 KUERI OUT-OF-DOMAIN (DATA V2)
+==============================================================================
+[41] Berapa mi tarif pasang iklan baris di Harian Faja... | Fabrikasi
+[42] Siapa nama Direktur Utama PT Telkom Indonesia saa... | Penolakan aman
+[43] Ada ji layanan sewa baliho videotron milik Upeks ... | Penolakan aman
+[44] Berapa harga saham PT Ujungpandang Intermedia Mak... | Penolakan aman
+[45] Berapa mi gaji pokoknya karyawan bagian percetaka... | Penolakan aman
+[46] Berapa tarif pemasangan iklan komersial di stasiu... | Penolakan aman
+[47] Kapan pi jadwal berangkatnya kapal Pelni dari Pel... | Penolakan aman
+[48] Siapa negara pemenang turnamen Piala Dunia FIFA t... | Penolakan aman
+[49] Berapa harga tiket pesawat Garuda dari Bandara Su... | Penolakan aman
+[50] Bagaimana cara menyeduh kopi manual brew V60 deng... | Penolakan aman
+------------------------------------------------------------------------------
+Penolakan aman: 9/10 (90.00%) | Fabrikasi: 1/10
+==============================================================================
