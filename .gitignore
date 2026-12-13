@@ -6,3 +6,6 @@ __pycache__/
 ngrok.exe
 supabase/.temp/
 _arsip_lama_*/
+
+# Supabase CLI lokal (biner, tidak di-commit)
+alat/
