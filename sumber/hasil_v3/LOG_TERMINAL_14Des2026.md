@@ -137,3 +137,14 @@ B_negasi sebelum: "Tidak ada jenis iklan di Upeks yang tarifnya belum ditetapkan
 B_negasi setelah: "Tidak ada jenis iklan di Upeks yang tarifnya Rp 0 atau gratis." + catatan netral
 Uji model setelah perubahan B: harus ditolak 12/12 | kueri sah 14/14 | B terpicu 2/2, catatan netral
 ```
+
+## 13. Berkas untuk sistem tayang (Supabase TIDAK diubah)
+Akses yang diperiksa: `.env` laptop tidak memuat SUPABASE_URL/SERVICE_ROLE_KEY; Supabase CLI, Node, dan Deno
+tidak terpasang; panel admin dan dasbor Supabase di browser belum login. Syfa tidak memegang akun Supabase.
+```bash
+python analisis_v3/buat_sql_uji_kueri_v3.py   # -> hasil_v3/supabase/ganti_uji_kueri_v3.sql (50 baris)
+# status: Faktual & Lengkap 36, Penolakan Aman 9, Abstain Aman 3, Faktual Sebagian 1, Entity Confusion 1; MRR 0.8625
+# draf guardrail tayang (#95), dibuat di salinan scratchpad lalu:
+diff -ruN a/functions b/functions > hasil_v3/supabase/guardrail_tayang.patch
+git apply --check --ignore-whitespace sumber/hasil_v3/supabase/guardrail_tayang.patch   # OK (belum diterapkan)
+```

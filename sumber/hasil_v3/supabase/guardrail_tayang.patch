@@ -1,0 +1,174 @@
+diff -ruN --strip-trailing-cr a/functions/_shared/guardrail.ts b/functions/_shared/guardrail.ts
+--- a/supabase/functions/_shared/guardrail.ts	1970-01-01 08:00:00.000000000 +0800
++++ b/supabase/functions/_shared/guardrail.ts	2026-12-14 02:47:43.913656500 +0800
+@@ -0,0 +1,95 @@
++// Pengaman deterministik (guardrail) - port TypeScript dari sumber/guardrail.py (versi v3, 14 Des 2026).
++// DRAF: belum di-deploy; menunggu keputusan penulis (komentar dosen #95).
++// A. Entitas lain  : kueri yang menyebut media/perusahaan lain ditolak sebelum LLM dipanggil.
++// B. Nilai nol     : "Rp 0" yang disajikan sebagai tarif diganti; kalimat negasi dibiarkan; catatan netral.
++// C. Nominal liar  : setiap nominal harus ada di konteks, atau hasil kali tarif konteks x angka di kueri,
++//                    atau jumlah 2-3 nominal sah di jawaban; jika tidak, jawaban diganti rujukan ke staf.
++
++export const KONTAK_STAF = "(0411) 457457 / 085396988079";
++const PENGECUALIAN = ["fajar graha pena", "graha pena", "fajar makassar grafika", "media fajar grup",
++  "media fajar group", "fajar grup", "fajar group"];
++const MEDIA_LAIN = ["fajar", "tribun", "tribun timur", "kompas", "radar makassar", "rakyat sulsel",
++  "berita kota", "sindo", "jawa pos", "jawapos", "republika", "detik", "antara",
++  "rcti", "sctv", "indosiar", "trans7", "trans 7", "trans tv", "metro tv", "tvri",
++  "tvone", "tv one", "kompas tv", "inews", "mnc", "celebes", "pedoman rakyat"];
++const NAMA_SENDIRI = new Set(["upeks", "ujungpandang", "ujung", "bisnis", "ini", "kalian", "kamu",
++  "anda", "ta", "kita", "kami"]);
++const POLA_MEDIA_UMUM = /\b(?:di|pada|milik|dari|untuk|ke)\s+(?:harian|koran|surat kabar|stasiun televisi|televisi|tv|radio|majalah|media|portal)\s+([a-z][\w-]*)/i;
++const POLA_RUPIAH = /Rp\.?\s*(\d[\d.,]*)/gi;
++const POLA_ANGKA_KUERI = /(?<![\w.,])(\d{1,4})(?![\d.,]\d)/g;
++const POLA_NOL = /Rp\.?\s*0[0.,]*0*\b(?:\s*\/\s*mm\s*\/\s*kolom)?/gi;
++const POLA_NEGASI = /\b(tidak|tak|bukan|tanpa)\b/i;
++const BATAS_PENGALI = 3;
++const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
++
++export function entitasLain(kueri: string): string | null {
++  let q = " " + (kueri ?? "").toLowerCase() + " ";
++  for (const f of PENGECUALIAN) q = q.split(f).join(" ");
++  for (const nama of MEDIA_LAIN) if (new RegExp("\\b" + esc(nama) + "\\b").test(q)) return nama;
++  const m = POLA_MEDIA_UMUM.exec(q);
++  if (m && !NAMA_SENDIRI.has(m[1].toLowerCase())) return m[1];
++  return null;
++}
++
++export const pesanTolakEntitas = (nama: string) =>
++  `Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai "${nama.replace(/\b\w/g, (c) => c.toUpperCase())}".`;
++
++function nilai(teksAngka: string): number {
++  const bagian = teksAngka.split(/,(?=\d{1,2}\b)/)[0];
++  const digit = bagian.replace(/\D/g, "");
++  return digit ? parseInt(digit, 10) : 0;
++}
++const nominal = (teks: string): [string, number][] =>
++  [...(teks ?? "").matchAll(POLA_RUPIAH)].map((m) => [m[0], nilai(m[1])]);
++
++function angkaKueri(kueri: string): number[] {
++  const s = new Set<number>();
++  for (const m of (kueri ?? "").matchAll(POLA_ANGKA_KUERI)) { const a = parseInt(m[1], 10); if (a > 0 && a <= 5000) s.add(a); }
++  return [...s].sort((x, y) => x - y);
++}
++function kombinasi<T>(xs: T[], r: number): T[][] {
++  if (r === 0) return [[]];
++  const out: T[][] = [];
++  xs.forEach((x, i) => kombinasi(xs.slice(i + 1), r - 1).forEach((k) => out.push([x, ...k])));
++  return out;
++}
++function nilaiTertelusur(konteks: Set<number>, kueri: string, jawaban: number[]): Set<number> {
++  const sah = new Set(konteks);
++  const angka = angkaKueri(kueri).slice(0, BATAS_PENGALI + 1);
++  if (!angka.length) return sah;
++  const penuh = angka.reduce((a, b) => a * b, 1);
++  const antara = new Set<number>();
++  for (let r = 1; r < angka.length; r++) for (const k of kombinasi(angka, r)) antara.add(k.reduce((a, b) => a * b, 1));
++  const dj = new Set(jawaban);
++  for (const v of konteks) {
++    sah.add(v * penuh);
++    if (dj.has(v * penuh)) for (const m of antara) sah.add(v * m);
++  }
++  return sah;
++}
++function gantiNol(teks: string): string {
++  return teks.replace(POLA_NOL, (cocok: string, offset: number) => {
++    const awal = Math.max(...[".", "!", "?", "\n"].map((c) => teks.lastIndexOf(c, offset - 1))) + 1;
++    return POLA_NEGASI.test(teks.slice(awal, offset)) ? cocok : "tidak tercantum dalam dokumen resmi (perlu konfirmasi staf)";
++  });
++}
++
++/** Aturan B dan C. Mengembalikan jawaban (mungkin diganti) dan daftar aturan yang terpicu. */
++export function periksaJawaban(jawaban: string, konteks: string, kueri = ""): { jawaban: string; terpicu: string[] } {
++  const terpicu: string[] = [];
++  const nk = new Set(nominal(konteks).map(([, v]) => v).filter((v) => v !== 0));
++  const nj = nominal(jawaban).map(([, v]) => v).filter((v) => v !== 0);
++  const sah = nilaiTertelusur(nk, kueri, nj);
++  const dasar = [...new Set(nj.filter((v) => sah.has(v)))].sort((a, b) => a - b);
++  for (const r of [2, 3]) for (const k of kombinasi(dasar, r)) sah.add(k.reduce((a, b) => a + b, 0));
++  const liar = nominal(jawaban).filter(([, v]) => v !== 0 && !sah.has(v)).map(([t]) => t);
++  if (liar.length) {
++    terpicu.push("C:nominal_tidak_ada_di_konteks=" + liar.join("|"));
++    return { jawaban: `Mohon maaf, Cbot Upeks belum dapat memastikan nominal tersebut dari dokumen resmi. Silakan konfirmasi langsung ke staf Divisi Iklan melalui ${KONTAK_STAF}.`, terpicu };
++  }
++  if (nominal(jawaban).some(([, v]) => v === 0)) {
++    terpicu.push("B:placeholder_nol");
++    jawaban = gantiNol(jawaban) + `\n\nCatatan: nilai Rp 0 tidak tercantum sebagai tarif dalam dokumen resmi. Silakan konfirmasi ke staf Divisi Iklan melalui ${KONTAK_STAF}.`;
++  }
++  return { jawaban, terpicu };
++}
+diff -ruN --strip-trailing-cr a/functions/_shared/inti.ts b/functions/_shared/inti.ts
+--- a/supabase/functions/_shared/inti.ts	2026-12-14 02:47:43.816131100 +0800
++++ b/supabase/functions/_shared/inti.ts	2026-12-14 02:48:05.109701900 +0800
+@@ -1,5 +1,6 @@
+ import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
+ 
++import { entitasLain, periksaJawaban, pesanTolakEntitas } from "./guardrail.ts";
+ export const MODEL_EMBED = "text-embedding-3-small";
+ export const MODEL_CHAT = "gpt-4o-mini";
+ export const TOP_K = 6;
+@@ -119,6 +120,9 @@
+   const t0 = performance.now();
+   let hits: Hit[] = [], jawaban = "", galat = false, tRet = 0, tGen = 0;
+   try {
++    const nama = entitasLain(pertanyaan); // guardrail aturan A
++    if (nama) jawaban = pesanTolakEntitas(nama);
++    else {
+     hits = await cari(db, pertanyaan);
+     tRet = (performance.now() - t0) / 1000;
+     if (!hits.length) jawaban = PESAN_BASIS_KOSONG;
+@@ -127,6 +131,8 @@
+       const j = await (await openai("chat/completions", { model: MODEL_CHAT, temperature: 0.3, messages: pesanChat(pertanyaan, hits) })).json();
+       jawaban = j.choices?.[0]?.message?.content ?? "";
+       tGen = (performance.now() - t1) / 1000;
++      jawaban = periksaJawaban(jawaban, hits.map((h) => h.teks).join("\n"), pertanyaan).jawaban; // aturan B dan C
++    }
+     }
+   } catch (e) {
+     galat = true;
+diff -ruN --strip-trailing-cr a/functions/tanya/index.ts b/functions/tanya/index.ts
+--- a/supabase/functions/tanya/index.ts	2026-12-14 02:47:43.820131900 +0800
++++ b/supabase/functions/tanya/index.ts	2026-12-14 02:48:05.108703600 +0800
+@@ -1,4 +1,5 @@
+ import { cari, catatLog, cors, type Hit, json, layanan, MODEL_CHAT, openai, PESAN_BASIS_KOSONG, pesanChat, terlaluSering } from "../_shared/inti.ts";
++import { entitasLain, periksaJawaban, pesanTolakEntitas } from "../_shared/guardrail.ts";
+ 
+ Deno.serve(async (req) => {
+   if (req.method === "OPTIONS") return new Response("ok", { headers: cors(req) });
+@@ -17,25 +18,24 @@
+       const t0 = performance.now();
+       let hits: Hit[] = [], jawaban = "", galat = false, tRet = 0, tGen = 0;
+       try {
++        // Guardrail aturan A: media/perusahaan lain ditolak sebelum pencarian dan LLM.
++        const nama = entitasLain(pertanyaan);
++        if (nama) { jawaban = pesanTolakEntitas(nama); kirim("sumber", []); kirim("teks", jawaban); }
++        else {
+         hits = await cari(db, pertanyaan);
+         tRet = (performance.now() - t0) / 1000;
+         kirim("sumber", hits);
+         if (!hits.length) { jawaban = PESAN_BASIS_KOSONG; kirim("teks", jawaban); }
+         else {
+           const t1 = performance.now();
+-          const r = await openai("chat/completions", { model: MODEL_CHAT, temperature: 0.3, stream: true, messages: pesanChat(pertanyaan, hits) });
+-          const reader = r.body!.getReader(); const dec = new TextDecoder(); let buf = "";
+-          baca: for (;;) {
+-            const { value, done } = await reader.read(); if (done) break;
+-            buf += dec.decode(value, { stream: true }); let n;
+-            while ((n = buf.indexOf("\n")) >= 0) {
+-              const baris = buf.slice(0, n).trim(); buf = buf.slice(n + 1);
+-              if (!baris.startsWith("data:")) continue;
+-              const d = baris.slice(5).trim(); if (d === "[DONE]") break baca;
+-              try { const t = JSON.parse(d).choices?.[0]?.delta?.content; if (t) { jawaban += t; kirim("teks", t); } } catch { /* potongan tidak utuh */ }
+-            }
+-          }
++          // Guardrail aturan B dan C memeriksa jawaban utuh, sehingga jawaban tidak lagi di-stream
++          // per token: teks dikirim sekali setelah lolos pemeriksaan.
++          const j = await (await openai("chat/completions", { model: MODEL_CHAT, temperature: 0.3, messages: pesanChat(pertanyaan, hits) })).json();
++          jawaban = j.choices?.[0]?.message?.content ?? "";
+           tGen = (performance.now() - t1) / 1000;
++          jawaban = periksaJawaban(jawaban, hits.map((h) => h.teks).join("\n"), pertanyaan).jawaban;
++          kirim("teks", jawaban);
++        }
+         }
+       } catch (e) {
+         galat = true; jawaban = (e as Error).message || "Terjadi gangguan.";
