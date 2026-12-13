@@ -62,7 +62,7 @@ def hitung_semua_metrik():
         "Profil Perusahaan",
         "Tarif Iklan dan Berlangganan",
         "Persyaratan Administrasi dan Pemasangan",
-        "File Regulasi",
+        "Panduan Layanan Periklanan dan Sirkulasi Upeks",
     ]
     stats_doc = {d: {"rr": [], "top1": 0, "recall": 0} for d in dokumen_list}
     stats_gaya = {"Baku": {"rr": [], "top1": 0, "recall": 0}, "Makassar": {"rr": [], "top1": 0, "recall": 0}}

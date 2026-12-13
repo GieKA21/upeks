@@ -1,0 +1,21 @@
+=== GUARDRAIL (USULAN - belum diverifikasi) ===
+[sebelum perbaikan aturan C]
+  Kueri yang harus ditolak/ditahan (entitas lain x11 + diskon liar x1): ditolak 12/12 = 100.00% (SK Wilson 95% 75.75-100.00)
+  Kueri sah (placeholder 4 + kontrol 5 + hitungan total 4 + potongan 1): dijawab 10/14 = 71.43% (SK Wilson 95% 45.35-88.28); tolak berlebih 4
+[setelah perbaikan aturan C]
+  Kueri yang harus ditolak/ditahan (entitas lain x11 + diskon liar x1): ditolak 12/12 = 100.00% (SK Wilson 95% 75.75-100.00)
+  Kueri sah (placeholder 4 + kontrol 5 + hitungan total 4 + potongan 1): dijawab 14/14 = 100.00% (SK Wilson 95% 78.47-100.00); tolak berlebih 0
+  Fabrikasi TANPA guardrail (atribusi tarif Upeks ke media lain): 7/11 kueri entitas lain pada kedua run (+2 ambigu); seluruhnya ditolak aturan A.
+  Aturan B: terpicu 2/2 oleh kata 'Rp 0' dari pengguna; jawaban tetap benar tetapi frasa pengganti & catatan menimbulkan efek samping (lihat catatan).
+
+=== ABLASI TANPA PDF (USULAN - belum diverifikasi) ===
+  30 kueri in-domain bertarget poster: DUKUNG 27/30 = 90.00% (SK Wilson 95% 74.38-96.54)
+  Pembanding sistem lengkap (audit 50 kueri, kueri 1-30): DUKUNG 28/30 (non-DUKUNG: 3, 20). Kehilangan karena PDF dikeluarkan: kueri 5 (Pemimpin Redaksi).
+  6 kueri khas poster: DUKUNG 4/6 (non-DUKUNG: 32 slogan, 36 contoh iklan)
+
+=== PASANGAN BAKU-DIALEK (USULAN - belum diverifikasi) ===
+  Peringkat target identik: 38/40 (beda: kueri 9 baku 4 vs dialek 2; kueri 35 baku 2 vs dialek 1)
+  MRR Ketat baku 0.8438 | dialek 0.8625
+  Jawaban DUKUNG baku 36/40 = 90.00% (SK Wilson 95% 76.95-96.04)
+  Jawaban DUKUNG dialek 35/40 = 87.50% (SK Wilson 95% 73.89-94.54)
+  Label sama pada 39/40 pasangan (beda: kueri 37).

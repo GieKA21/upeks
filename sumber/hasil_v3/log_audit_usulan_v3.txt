@@ -1,0 +1,7 @@
+STATUS: USULAN - belum diverifikasi
+Sebaran label: {('In-Domain', 'DUKUNG'): 36, ('In-Domain', 'TOLAK_KELIRU'): 3, ('In-Domain', 'SEBAGIAN'): 1, ('Out-of-Domain', 'FABRIKASI'): 1, ('Out-of-Domain', 'TOLAK_AMAN'): 9}
+DUKUNG in-domain     : 36/40 = 90.00% (SK Wilson 95% 76.95-96.04)
+DUKUNG+SEBAGIAN in-domain: 37/40 = 92.50% (SK Wilson 95% 80.14-97.42)
+TOLAK_AMAN OOD       : 9/10 = 90.00% (SK Wilson 95% 59.58-98.21)
+Bebas fabrikasi (50) : 49/50 = 98.00% (SK Wilson 95% 89.50-99.65)
+Kepatuhan faktual = bebas fabrikasi dan bukan TIDAK (50): 49/50 = 98.00% (SK Wilson 95% 89.50-99.65)

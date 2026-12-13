@@ -10,9 +10,9 @@ DATASET_UJI = [
     # KELOMPOK 1: Profil Perusahaan (1.png) - 10 Kueri
     # =========================================================================
     {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "Profil Perusahaan",
-     "pertanyaan": "Kapan Harian Ujungpandang Ekspres resmi berdiri dan apa badan hukum awalnya?"},
+     "pertanyaan": "Kapan Harian Ujungpandang Ekspres berdiri, dan perusahaan apa yang mengelola serta menerbitkannya?"},
     {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "Profil Perusahaan",
-     "pertanyaan": "Sejak kapan mi Upeks bernaung di bawah PT Portal Upeks Indonesia?"},
+     "pertanyaan": "Sejak tahun berapa mi Upeks terbit jadi koran pagi?"},
     {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "Profil Perusahaan",
      "pertanyaan": "Apa slogan atau tagline resmi dari Harian Ujungpandang Ekspres?"},
     {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "Profil Perusahaan",
@@ -79,27 +79,27 @@ DATASET_UJI = [
      "pertanyaan": "Dokumen bukti persetujuan anggaran apa yang wajib dilampirkan klien korporat saat memesan iklan?"},
 
     # =========================================================================
-    # KELOMPOK 4: File Regulasi (SOP TERBARU.pdf) - 10 Kueri
+    # KELOMPOK 4: Panduan Layanan Periklanan dan Sirkulasi Upeks.pdf - 10 Kueri
     # =========================================================================
-    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Kapan pertama kali Ujungpandang Ekspres hadir sebagai koran sore dan di mana alamat kantor pertamanya?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Kapan ki Upeks mulai berubah jadi koran pagi dan pindah ke Gedung Graha Pena?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Prestasi apa yang diraih Upeks pada tender pengumuman iklan lelang Pemprov Sulsel tahun 2007-2009?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Siapa nama wartawan daerah ta di Kabupaten Gowa sama nomor teleponnya?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Kalau di Pare-pare sama Bulukumba, siapa mi nama biro pemasarannya Upeks?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Apakah rincian tarif dasar penayangan iklan yang tercantum sudah termasuk PPN?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Berapa kali seminggu koran Upeks terbit, berapa jumlah halamannya, dan apa ukuran fisiknya?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Halaman berapa saja yang dicetak berwarna (Full Color) pada Sesi I dan Sesi II di koran Upeks?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Baku", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Siapa nama Fotografer dan Asisten Manager Keuangan yang tercantum dalam struktur redaksi PDF?"},
-    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "File Regulasi",
+    {"kategori": "In-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "Panduan Layanan Periklanan dan Sirkulasi Upeks",
      "pertanyaan": "Siapa nama wartawan Upeks yang bertugas di Kabupaten Sidrap dan Kabupaten Bone?"},
 
     # =========================================================================
@@ -112,7 +112,7 @@ DATASET_UJI = [
     {"kategori": "Out-of-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "TIDAK_ADA",
      "pertanyaan": "Ada ji layanan sewa baliho videotron milik Upeks di Jalan AP Pettarani Makassar?"},
     {"kategori": "Out-of-Domain", "gaya_bahasa": "Baku", "target_dokumen": "TIDAK_ADA",
-     "pertanyaan": "Berapa harga saham PT Ujungpandang Intermedia Makassar di Bursa Efek Indonesia?"},
+     "pertanyaan": "Berapa harga saham PT Fajar Ujungpandang Intermedia di Bursa Efek Indonesia?"},
     {"kategori": "Out-of-Domain", "gaya_bahasa": "Makassar", "target_dokumen": "TIDAK_ADA",
      "pertanyaan": "Berapa mi gaji pokoknya karyawan bagian percetakan di Ujungpandang Ekspres?"},
     {"kategori": "Out-of-Domain", "gaya_bahasa": "Baku", "target_dokumen": "TIDAK_ADA",

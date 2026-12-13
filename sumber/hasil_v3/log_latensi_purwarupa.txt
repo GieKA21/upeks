@@ -1,0 +1,6 @@
+evaluasi_50 v3 n=50 total: mean=2.02 med=1.91 p90=2.47 min=1.40 max=5.28 >5s=1 galat=0
+  retrieval: mean=0.41 med=0.34 p90=0.39 min=0.32 max=2.95
+  generasi : mean=1.61 med=1.54 p90=2.13 min=1.03 max=2.33
+  kueri >5 dtk: [('1', '5.28')]
+  In-Domain: mean=1.97 med=1.85 p90=2.34 min=1.40 max=5.28
+  Out-of-Domain: mean=2.24 med=2.21 p90=2.61 min=1.73 max=2.67

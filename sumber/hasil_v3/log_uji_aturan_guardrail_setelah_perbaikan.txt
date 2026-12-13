@@ -1,0 +1,15 @@
+B_placeholder -> DIGANTI (B)  | B terpicu (nominal nol dianggap belum ditetapkan)
+B_nol_desimal -> DIGANTI (B)  | B terpicu
+C_liar        -> DITOLAK (C)  | DITOLAK (45.000 = tarif lama, tidak ada di konteks)
+C_diskon      -> DITOLAK (C)  | DITOLAK (diskon tidak ada di dokumen)
+C_liar_hitung -> DITOLAK (C)  | DITOLAK (PPN tidak ada di dokumen)
+kontrol_sah   -> LOLOS        | LOLOS
+kontrol_sah   -> LOLOS        | LOLOS
+hitung_sah    -> LOLOS        | LOLOS (hitungan benar dari tarif dokumen)
+hitung_sah    -> LOLOS        | LOLOS
+hitung_sah    -> LOLOS        | LOLOS
+hitung_sah    -> LOLOS        | LOLOS
+hitung_sah_jumlah -> LOLOS        | LOLOS (penjumlahan nominal sah)
+hitung_salah  -> DITOLAK (C)  | DITOLAK (hitungan keliru)
+hitung_salah_tarif_lain -> LOLOS        | KETERBATASAN: 2.000.000 = Rp 10.000 x 200 (tarif kategori lain) sehingga tertelusur dan LOLOS; guardrail tidak tahu tarif mana yang dimaksud
+hitung_salah  -> DITOLAK (C)  | DITOLAK (hitungan keliru)

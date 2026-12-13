@@ -1,0 +1,76 @@
+﻿Poster;Kelompok;Butir;Nilai pada poster;Nilai hasil ekstraksi;Benar;Catatan
+1.png;Identitas;Tanggal berdiri;12 Juni 2000;12 Juni 2000;1;
+1.png;Identitas;Format awal;koran sore (Harian Sore Ujungpandang Ekspres);koran sore (Harian Sore Ujungpandang Ekspres);1;
+1.png;Identitas;Tahun menjadi koran pagi;2001;2001;1;
+1.png;Identitas;Pengelola;PT Ujungpandang Ekspres Harian Bisnis;PT Ujungpandang Ekspres Harian Bisnis;1;
+1.png;Identitas;Penerbit;PT Fajar Ujungpandang Intermedia (Fajar Group);PT Fajar Ujungpandang Intermedia (Fajar Group);1;
+1.png;Kontak;Telepon / WA Kantor;(0411) 457457 / 085396988079;(0411) 457457 / 085396988079;1;
+1.png;Kontak;Faks;(0411) 456626;(0411) 456626;1;
+1.png;Kontak;WA Chatbot;0851-9908-5200;0851-9908-5200;1;
+1.png;Kontak;Percetakan (nama, alamat);PT Fajar Makassar Grafika, Jalan Pattene Raya No. 1 Makassar;PT Fajar Makassar Grafika, Jalan Pattene Raya No. 1 Makassar;1;
+1.png;Kontak;Telepon percetakan;0411 8955360 / 085102238913;0411 8955360 / 085102238913;1;
+1.png;Kontak;Email perusahaan;redaksi_upeks@yahoo.co.id;redaksi_upeks@yahoo.co.id;1;
+1.png;Kontak;Email iklan 1;upeksiklan@yahoo.co.id;upeksiklan@yahoo.co.id;1;
+1.png;Kontak;Email iklan 2;upeksiklan@gmail.com;upeksiklan@gmail.com;1;
+1.png;Kontak;Website;www.upeks.co.id;www.upeks.co.id;1;
+1.png;Kontak;YouTube;youtube.com/@upekscoid5033;youtube.com/upekscoid5033;0;Tanda @ hilang
+1.png;Kontak;TikTok;tiktok.com/@upeks.co.id;tiktok.com/@upekscoid;0;Berubah
+1.png;Kontak;Instagram;instagram.com/upeks.co.id/;instagram.com/upeks.co.id/;1;
+1.png;Kontak;Facebook;facebook.com/upekscoid/;facebook.com/upekscoid;0;"PERBATASAN: hanya garis miring akhir hilang; URL setara"
+1.png;Kontak;Alamat kantor;Graha Pena Fajar Makassar Lt. III, Jl. Urip Sumoharjo No. 20, Makassar 90231;Graha Pena Fajar Makassar Lt. III, Jl. Urip Sumoharjo No. 20, Makassar 90231;1;"Kaki halaman; email kaki halaman diekstrak keliru (redaksi_upeks.co.id) dan nomor kantor diberi label WA Chatbot, tetapi keduanya butir berulang"
+1.png;Struktur;Pemimpin Umum;Buyung Maksum;Buyung Maksum;1;
+1.png;Struktur;Wakil Pemimpin Umum;Muhammad Akbar;Muhammad Akbar;1;
+1.png;Struktur;Manajer Umum / HRD;H. Muchtar Arifuddin;H. Muchtar Arifuddin;1;Label ditulis MANAGER (poster: MANAJER)
+1.png;Struktur;Manajer Sirkulasi;Ibrahim;Ibrahim;1;Label ditulis MANAGER
+1.png;Struktur;Manajer Iklan;Rusli Siri;Rusli Siri;1;Label ditulis MANAGER
+1.png;Struktur;Manajer Keuangan;Fitriyanti Solong;Fitriyanti Solong;1;Label ditulis MANAGER
+1.png;Struktur;Pemimpin Redaksi;H. Abdul Jabbar;(tidak terekstrak);0;Jabatan dan nama hilang dari tabel
+1.png;Struktur;Sekretaris Redaksi;Meiske Wagiu;Meiske Wagiu;1;
+1.png;Struktur;Redaktur Pelaksana;Arifuddin;Arifuddin;1;PERBATASAN: label ditulis REDAKTOR
+1.png;Struktur;Kepala Pracetak;Rahmat;Rahmat;1;
+1.png;Struktur;Anggota (Pracetak);Ela Maspoer;Ela Maspoer;1;
+2.png;Tabel tarif;Iklan Umum - BW;Rp 20.000 / mm/kolom;Rp 20.000 / mm/kolom;1;
+2.png;Tabel tarif;Iklan Umum - FC;Rp 30.000 / mm/kolom;Rp 30.000 / mm/kolom;1;
+2.png;Tabel tarif;Iklan Mungil - BW;Rp 10.000 / mm/kolom;Rp 10.000 / mm/kolom;1;
+2.png;Tabel tarif;Iklan Mungil - FC;Rp 15.000 / mm/kolom;Rp 15.000 / mm/kolom;1;
+2.png;Tabel tarif;Iklan Duka Cita - BW;Rp 10.000 / mm/kolom;Rp 10.000 / mm/kolom;1;
+2.png;Tabel tarif;Iklan Duka Cita - FC;Rp 15.000 / mm/kolom;Rp 15.000 / mm/kolom;1;
+2.png;Tabel tarif;Advertorial / Seremoni - BW;Rp 10.000 / mm/kolom;Rp 10.000 / mm/kolom;1;"Label ditulis Serimoni; nilai benar"
+2.png;Tabel tarif;Advertorial / Seremoni - FC;Rp 16.000 / mm/kolom;Rp 16.000 / mm/kolom;1;"Label ditulis Serimoni; nilai benar"
+2.png;Tabel tarif;Iklan Baris - BW;Rp 10.000 / baris;Rp 10.000 / baris;1;
+2.png;Tabel tarif;Iklan Baris - FC;Tidak tersedia;Tidak tersedia;1;
+2.png;Keterangan iklan;Iklan Umum;bergambar berdesain bebas (logo, foto produk) di halaman berita;bergambar berdesain bebas (logo, foto produk) di halaman berita;1;
+2.png;Keterangan iklan;Iklan Mungil;kotak kecil (umumnya 1–2 kolom) berdesain sederhana;kotak kecil (umumnya 1-2 kolom) berdimensi sederhana;0;berdesain->berdimensi
+2.png;Keterangan iklan;Iklan Duka Cita;berbingkai berisi ungkapan belasungkawa;berbentuk berisi ungkapan belasungkawa;0;berbingkai->berbentuk
+2.png;Keterangan iklan;Advertorial;"artikel/berita berbayar, diberi label ""Advertorial""";"artikel/berita berbayar, diberi label ""Advertorial""";1;
+2.png;Keterangan iklan;Seremoni;iklan ucapan (hari jadi, hari besar, pelantikan, peresmian);iklan ucapan (hari jadi, hari besar, pelantikan, peresmian);1;Label ditulis Serimoni
+2.png;Keterangan iklan;Iklan Baris;teks saja per kategori, Rp 10.000 per baris;teks saja per kategori, Rp 10.000 per baris;1;
+2.png;Keterangan iklan;Cara hitung dan PPN;"jumlah kolom × tinggi iklan (mm) × tarif per mm/kolom; belum termasuk PPN";(tidak terekstrak);0;Baris Cara hitung hilang
+2.png;Sirkulasi;Langganan dalam kota;Rp 80.000 / bulan (Dalam Kota Makassar);Rp 80.000 / bulan (Dalam Kota Makassar);1;
+2.png;Sirkulasi;Langganan luar kota;Rp 90.000 s.d. Rp 100.000 / bulan per pelanggan (tergantung daerah);Rp 90.000 s.d. Rp 100.000 / bulan per pelanggan (tergantung daerah);1;
+2.png;Sirkulasi;Ongkos kirim;Rp 500 / eksemplar;Rp 500 / eksemplar;1;
+2.png;Sirkulasi;Harga eceran;Harga Eceran: Rp 4.000 / eksemplar;Harga Ekstra: Rp 4.000 / eksemplar;0;"Label Eceran->Ekstra; nominal benar"
+2.png;Kontak;Alamat kantor;Graha Pena Fajar Makassar Lt. III, Jl. Urip Sumoharjo No. 20, Makassar 90231;Graha Pena Fajar Makassar Ltr. III, Jl. Urip Sumoharjo No. 20, Makassar 90231;0;Lt.->Ltr.
+2.png;Kontak;Telepon kantor;(0411) 457457;(0411) 457457;1;
+2.png;Kontak;WA Kantor;085396988079;085396988079;1;
+2.png;Kontak;Chatbot WA;0851-9908-5200;0851-9908-6200;0;5200->6200
+2.png;Kontak;Email redaksi;redaksi_upeks@yahoo.co.id;redaksi.upkes@yahoo.co.id;0;_->., Upeks->Upkes
+2.png;Kontak;Website;www.upeks.co.id;www.upkes.co.id;0;Upeks->Upkes
+3.png;Kontak;Telepon / WA Kantor;(0411) 457457 / 085396988079;(0411) 457457 / 085396988079;1;
+3.png;Kontak;WA Chatbot;0851-9908-5200;0851-9908-5200;1;Nomor di bawah kode QR tidak terekstrak, tetapi butir berulang
+3.png;Kontak;Email iklan 1;upeksiklan@yahoo.co.id;upeksiklan@yahoo.co.id;1;
+3.png;Kontak;Email iklan 2;upeksiklan@gmail.com;upeksiklan@gmail.com;1;
+3.png;Kontak;Rujukan jaringan wartawan/biro;melalui jaringan Wartawan Daerah dan Biro Pemasaran;melalui jaringan Wartawan Daerah dan Biro Pemasaran;1;
+3.png;Syarat berlangganan;Formulir berlangganan;nama, nomor telepon aktif, paket;nama, nomor telepon aktif, paket;1;
+3.png;Syarat berlangganan;Identitas diri;KTP (perorangan) / ID Card-Name Card (perkantoran);KTP (perorangan) / ID Card-Name Card (perkantoran);1;
+3.png;Syarat berlangganan;Peta/denah lokasi;denah atau share location untuk loper;denah atau share location untuk loper;1;
+3.png;Syarat berlangganan;Pembayaran awal;lunas bulan pertama;lunas bulan pertama;1;
+3.png;Integritas;Wartawan tidak memungut biaya;tidak memungut biaya atau imbalan apa pun;tidak memungut biaya atau imbalan apa pun;1;Kalimat lanjutan Butuh bantuan->Bantu kami (bukan butir)
+3.png;Syarat iklan;FPI;diisi lengkap dengan stempel perusahaan pemasang;diisi lengkap dengan stempel perusahaan pemasang;1;
+3.png;Syarat iklan;Copy NPWP;untuk penerbitan Faktur Pajak standar;untuk penerbitan Faktur Pajak standar;1;Kata kerja Dibutuhkan->Diperlukan (di luar nilai butir)
+3.png;Syarat iklan;SPK / PO;bukti sah persetujuan anggaran dan penayangan;bukti dan persetujuan anggaran dan penayangan;0;sah->dan
+3.png;Syarat iklan;Materi final;PDF/TIFF/JPG min. 300dpi, maks. H-2;PDF/TIFF/JPG min. 300dpi, maks. H-2;1;
+3.png;Syarat iklan;Bukti transfer;Full Payment di muka, kecuali instansi bertempo;Full Payment di muka, kecuali instansi bertempo;1;
+3.png;Kontak;Alamat kantor;Graha Pena Fajar Makassar Lt. III, ...;Graha Pena Fajar Makassar Lt. III, ...;1;
+3.png;Kontak;Email redaksi;redaksi_upeks@yahoo.co.id;redaksi.upeks@yahoo.co.id;0;_->.
+3.png;Kontak;Website;www.upeks.co.id;www.upeks.co.id;1;

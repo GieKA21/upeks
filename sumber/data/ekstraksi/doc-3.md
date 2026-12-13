@@ -6,9 +6,10 @@ Tingkatkan visibilitas bisnis, instansi, atau produk Anda melalui jaringan pemba
 
 Proses berlangganan maupun penempatan materi iklan sangatlah mudah. Anda dapat langsung berkonsultasi dan melakukan pemesanan melalui:
 
-- **Telepon / WhatsApp Admin:** (0411) 457457 / 085396988079
+- **Telepon / WhatsApp Kantor:** (0411) 457457 / 085396988079
+- **WhatsApp Chatbot Layanan Informasi:** 0851-9908-5200
 - **Email Resmi Layanan Iklan:** upeksiklan@yahoo.co.id atau upeksiklan@gmail.com
-- **Anda juga dapat berkoordinasi secara langsung melalui jurnalis Wartawan Daerah dan Biro Pemasaran kami yang terdekat di kota Anda (silakan lihat tabel kontak pada Bagian 3).**
+- **Anda juga dapat berkoordinasi secara langsung melalui jaringan Wartawan Daerah dan Biro Pemasaran kami yang terdekat di kota Anda.**
 
 ---
 
@@ -21,19 +22,18 @@ Proses berlangganan maupun penempatan materi iklan sangatlah mudah. Anda dapat l
 ---
 
 ### Syarat Pemasangan Iklan (Klien Korporat / Instansi)
-- **Formulir Pemesanan Iklan (FPI):** Diisi lengkap dengan stempel perusahaan pemesan.
-- **Copy NPWP Perusahaan:** Dibutuhkan untuk keperluan penerbitan Faktur Pajak standar.
-- **Surat Perintah Kerja (SPK) / Purchase Order (PO):** Sebagai bukti sah persetujuan anggaran dan penayangan iklan.
+- **Formulir Pemesanan Iklan (FPI):** Diisi lengkap dengan stempel perusahaan pemasang.
+- **Copy NPWP Perusahaan:** Diperlukan untuk keperluan penerbitan Faktur Pajak standar.
+- **Surat Perintah Kerja (SPK) / Purchase Order (PO):** Sebagai bukti dan persetujuan anggaran dan penayangan iklan.
 - **Materi Final (Desain):** Format High Resolution (PDF/TIFF/JPG min. 300dpi), diserahkan maksimal H-2 sebelum tanggal terbit.
 - **Bukti Transfer:** Berlaku sistem Full Payment di muka, kecuali bagi instansi yang memiliki kesepakatan tempo pembayaran khusus.
 
 ---
 
-**Integritas adalah prioritas kami. Wartawan Harian UPEKS bertugas dengan tanda pengenal resmi dan tidak memungut biaya atau imbalan apa pun di lapangan. Butuh bantuan menemukan agen pemasaran daerah atau ingin mengetahui daftar wartawan resmi di wilayah Anda? Asisten cerdas kami siap membantu, hubungi chatbot di samping!**
+**Integritas adalah prioritas kami. Wartawan Harian UPEKS bertugas dengan tanda pengenal resmi dan tidak memungut biaya atau imbalan apa pun di lapangan. Bantu kami menemukan agen pemasaran daerah atau ingin mengetahui daftar wartawan resmi di wilayah Anda? Chatbot layanan informasi kami siap membantu, pindai kode QR di samping!**
 
-**WA:** 081248829277
+---
 
-**Fajar Graha Pena Makassar Lt. III, Jl. Urip Sumoharjo No. 20, Makassar 90231**
-
-**Telp:** (0411) 457457 / WA: 085396988079  
-**Email:** redaksi.upeks@yahoo.co.id | **Web:** upeks.co.id
+**Graha Pena Fajar Makassar Lt. III, Jl. Urip Sumoharjo No. 20, Makassar 90231**  
+**Telp:** (0411) 457457 | WA Kantor: 085396988079 | Chatbot WA: 0851-9908-5200  
+**Email:** redaksi.upeks@yahoo.co.id | Web: www.upeks.co.id**

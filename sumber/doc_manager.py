@@ -382,7 +382,7 @@ if __name__ == "__main__":
     print("[INFO] MEMULAI EKSTRAKSI PDF VIA TERMINAL")
     print("="*50)
     
-    nama_pdf = "SOP TERBARU.pdf"
+    nama_pdf = "Panduan Layanan Periklanan dan Sirkulasi Upeks.pdf"
     path_pdf = os.path.join(DIR_PDF, nama_pdf)
     
     if os.path.exists(path_pdf):
@@ -390,7 +390,7 @@ if __name__ == "__main__":
         
         # Panggil fungsi ekstraksi teks PDF
         teks_hasil = ekstrak_teks_pdf(path_pdf)
-        path_out = os.path.join(DIR_EKSTRAKSI, "SOP TERBARU_extracted.md")
+        path_out = os.path.join(DIR_EKSTRAKSI, "Panduan Layanan Periklanan dan Sirkulasi Upeks_extracted.md")
         _tulis_teks(path_out, teks_hasil)
         
         # Memecah chunk berdasarkan paragraf/teks yang valid

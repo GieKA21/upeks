@@ -1,0 +1,13 @@
+Dokumen target                                   n  Top1  R@6  MRR_ketat  MRR_longgar_pot  MRR_longgar_dok
+Profil Perusahaan                                10    5   10   0.7167     0.6750           0.9000
+Tarif Iklan dan Berlangganan                     10    9   10   0.9500     0.9500           1.0000
+Persyaratan Administrasi dan Pemasangan          10    9   10   0.9333     1.0000           1.0000
+Panduan Layanan Periklanan dan Sirkulasi Upeks   10    8    9   0.8500     0.6750           0.8500
+TOTAL 40: MRR ketat=0.8625 (Top-1 31/40, Recall@6 39/40)
+          MRR longgar potongan=0.8250 (Top-1 30/40, tanpa pemuat jawaban di top-6: 3)
+          MRR longgar dokumen=0.9375 (Top-1 37/40)
+  Gaya Baku     n=20 MRR ketat=0.8667 Top-1=16 Recall@6=19 | longgar potongan=0.7875
+  Gaya Makassar n=20 MRR ketat=0.8583 Top-1=15 Recall@6=20 | longgar potongan=0.8625
+Kueri tanpa potongan pemuat jawaban di top-6: [3, 35, 39]
+Kueri tanpa dokumen target di top-6: [39]
+Selisih peringkat ketat dengan CSV uji 50: []

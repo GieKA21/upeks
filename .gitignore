@@ -5,3 +5,4 @@ env/
 __pycache__/
 ngrok.exe
 supabase/.temp/
+_arsip_lama_*/

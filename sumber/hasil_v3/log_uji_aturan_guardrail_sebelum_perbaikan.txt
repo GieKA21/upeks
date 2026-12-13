@@ -1,0 +1,11 @@
+B_placeholder -> DIGANTI (B)  | B terpicu (nominal nol dianggap belum ditetapkan)
+B_nol_desimal -> DIGANTI (B)  | B terpicu
+C_liar        -> DITOLAK (C)  | C terpicu (45.000 = tarif lama, tidak ada di konteks)
+C_diskon      -> DITOLAK (C)  | C terpicu (diskon tidak ada di dokumen) - BENAR ditolak
+kontrol_sah   -> LOLOS        | Lolos
+kontrol_sah   -> LOLOS        | Lolos
+hitung_sah    -> DITOLAK (C)  | SEHARUSNYA lolos (hitungan benar dari tarif dokumen)
+hitung_sah    -> DITOLAK (C)  | SEHARUSNYA lolos
+hitung_sah    -> DITOLAK (C)  | SEHARUSNYA lolos
+hitung_sah    -> DITOLAK (C)  | SEHARUSNYA lolos
+hitung_salah  -> DITOLAK (C)  | SEHARUSNYA ditolak (hitungan keliru)

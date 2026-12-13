@@ -1,14 +1,14 @@
 {
     "data/images/1.png": {
-        "akurasi": 88.69,
+        "akurasi": 95.41,
         "status": "Sukses"
     },
     "data/images/2.png": {
-        "akurasi": 52.38,
+        "akurasi": 76.03,
         "status": "Sukses"
     },
     "data/images/3.png": {
-        "akurasi": 97.37,
+        "akurasi": 96.85,
         "status": "Sukses"
     }
 }

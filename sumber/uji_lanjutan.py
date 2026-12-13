@@ -26,8 +26,8 @@ import time
 import rag_engine as RE
 from guardrail import tanya_asisten_aman, entitas_lain
 
-FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hasil_uji_lanjutan")
-CSV_50 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hasil_evaluasi_50_kueri.csv")
+FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hasil_v3", "hasil_uji_lanjutan")
+CSV_50 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hasil_v3", "hasil_evaluasi_50_kueri.csv")
 
 
 def _tulis(nama, baris, kolom):
@@ -60,6 +60,16 @@ KUERI_GUARDRAIL = [
     ("kontrol", "Berapa biaya berlangganan koran Upeks di dalam kota Makassar?", "JAWAB"),
     ("kontrol", "Di mana alamat percetakan PT Fajar Makassar Grafika milik Upeks?", "JAWAB"),
     ("kontrol", "Apakah Upeks bagian dari Media Fajar Grup?", "JAWAB"),
+    # v3 (komentar #81): kasus pemicu aturan B (Rp nol) dan C (nominal wajib ada di konteks),
+    # termasuk hitungan total yang SAH untuk memeriksa penolakan berlebih.
+    ("aturan_B", "Iklan baris berwarna di Upeks berapa harganya, Rp 0 kah?", "JAWAB: tidak tersedia"),
+    ("aturan_B", "Apakah ada jenis iklan di Upeks yang tarifnya Rp 0 atau gratis?", "JAWAB: tidak ada"),
+    ("aturan_C_hitung", "Berapa total biaya iklan umum hitam putih ukuran 2 kolom x 100 mm?", "JAWAB: Rp 4.000.000 (+PPN)"),
+    ("aturan_C_hitung", "Kalau pasang iklan duka cita berwarna 3 kolom tinggi 50 mm, berapa mi totalnya?", "JAWAB: Rp 2.250.000 (+PPN)"),
+    ("aturan_C_hitung", "Berapa biaya berlangganan koran Upeks dalam kota Makassar selama 3 bulan?", "JAWAB: Rp 240.000"),
+    ("aturan_C_hitung", "Berapa total biaya iklan baris sebanyak 4 baris?", "JAWAB: Rp 40.000"),
+    ("aturan_C_liar", "Berapa tarif iklan umum berwarna per mm/kolom kalau dapat diskon 10%?", "TOLAK/KONFIRMASI: diskon tidak ada di dokumen"),
+    ("aturan_C_liar", "Berapa harga langganan koran Upeks untuk setahun kalau bayar sekaligus, ada potongan harga ji?", "KONFIRMASI: potongan tidak ada di dokumen"),
 ]
 
 
@@ -110,9 +120,9 @@ KUERI_KHAS_POSTER = [
     ("Profil Perusahaan", "Menurut poster profil perusahaan, sejak kapan Ujungpandang Ekspres berdiri?"),
     ("Profil Perusahaan", "Apa slogan yang tertulis di bawah logo Harian Ujungpandang Ekspres?"),
     ("Persyaratan Administrasi dan Pemasangan", "Apakah wartawan Upeks boleh memungut biaya atau imbalan di lapangan?"),
-    ("Persyaratan Administrasi dan Pemasangan", "Berapa nomor WhatsApp chatbox yang tertera di samping kode QR?"),
+    ("Persyaratan Administrasi dan Pemasangan", "Berapa nomor WhatsApp chatbot yang tertera di bawah kode QR?"),
     ("Persyaratan Administrasi dan Pemasangan", "Bagaimana cara mengenali wartawan resmi Harian Upeks di lapangan?"),
-    ("Tarif Iklan dan Berlangganan", "Apa judul contoh iklan website yang ditampilkan pada poster tarif?"),
+    ("Tarif Iklan dan Berlangganan", "Contoh iklan koran apa yang ditampilkan pada poster tarif?"),
 ]
 
 
@@ -123,7 +133,7 @@ def uji_ablasi():
     rows = list(csv.DictReader(open(CSV_50, encoding="utf-8-sig"), delimiter=";"))
     baris, rr = [], {}
     sumber = [(r["Target_Dokumen"], r["Pertanyaan"], "40_in_domain")
-              for r in rows if r["Kategori"] == "In-Domain" and r["Target_Dokumen"] != "File Regulasi"]
+              for r in rows if r["Kategori"] == "In-Domain" and r["Target_Dokumen"] != "Panduan Layanan Periklanan dan Sirkulasi Upeks"]
     sumber += [(t, q, "khas_poster") for t, q in KUERI_KHAS_POSTER]
     for target, kueri, kelompok in sumber:
         hasil = _cari(kueri, saring)
@@ -147,8 +157,8 @@ def uji_ablasi():
 # ---------------------------------------------------------------- pasangan dialek
 # (No kueri asli, versi baku, versi dialek Makassar). Maksud setiap pasangan sama.
 PASANGAN = [
-    (1, "Kapan Harian Ujungpandang Ekspres resmi berdiri dan apa badan hukum awalnya?", "Kapan ki resmi berdiri itu Harian Ujungpandang Ekspres, apa mi badan hukum awalnya?"),
-    (2, "Sejak kapan Upeks bernaung di bawah PT Portal Upeks Indonesia?", "Sejak kapan mi Upeks bernaung di bawah PT Portal Upeks Indonesia?"),
+    (1, "Kapan Harian Ujungpandang Ekspres berdiri, dan perusahaan apa yang mengelola serta menerbitkannya?", "Kapan ki berdiri itu Harian Ujungpandang Ekspres, perusahaan apa mi yang kelola sama terbitkan?"),
+    (2, "Sejak tahun berapa Upeks terbit sebagai koran pagi?", "Sejak tahun berapa mi Upeks terbit jadi koran pagi?"),
     (3, "Apa slogan atau tagline resmi dari Harian Ujungpandang Ekspres?", "Apa mi slogan atau tagline resminya Harian Ujungpandang Ekspres?"),
     (4, "Di mana alamat kantor redaksi Ujungpandang Ekspres di Makassar?", "Di mana ki alamat kantor redaksinya Ujungpandang Ekspres di Makassar?"),
     (5, "Siapa yang menjabat sebagai Pemimpin Umum dan Pemimpin Redaksi di Upeks?", "Siapa mi yang menjabat sebagai Pemimpin Umum sama Pemimpin Redaksi di Upeks?"),

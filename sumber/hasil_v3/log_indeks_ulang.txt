@@ -1,0 +1,7 @@
+  return Chroma(
+doc-1 Profil Perusahaan terindeks chunk= 15 F1= 95.41 
+doc-2 Tarif Iklan dan Berlangganan terindeks chunk= 8 F1= 75.77 
+doc-3 Persyaratan Administrasi dan Pemasangan terindeks chunk= 6 F1= 96.85 
+doc-4 Panduan Layanan Periklanan dan Sirkulasi Upeks terindeks chunk= 17 F1= None 
+total vektor 46
+Counter({('doc-4', 'data/pdf/Panduan Layanan Periklanan dan Sirkulasi Upeks.pdf'): 17, ('doc-1', 'data/images/1.png'): 15, ('doc-2', 'data/images/2.png'): 8, ('doc-3', 'data/images/3.png'): 6})
