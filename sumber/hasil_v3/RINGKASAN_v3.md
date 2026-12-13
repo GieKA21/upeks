@@ -67,3 +67,24 @@ Hasil:
    (Fotografer & Asisten Manajer Keuangan di PDF) — dokumen/potongan pemuat jawaban tidak masuk top-6.
 5. **Ablasi:** tanpa PDF, 30 kueri poster hanya kehilangan No 5 (Pemimpin Redaksi ada di PDF, tidak terekstrak dari poster).
 6. Data Supabase/situs tayang **tidak diubah**; seed `data/*.json` lama dipindahkan ke arsip dan belum dibuat ulang.
+
+## Perubahan catatan aturan B (disetujui Syfa, 14 Des 2026)
+
+Masalah: dokumen v3 tidak memuat "Rp 00.000", tetapi aturan B (terpicu oleh "Rp 0" dari pengguna) menambahkan
+catatan "tarif yang tertulis Rp 00.000 pada dokumen resmi belum ditetapkan", dan penggantian frasa membuat kalimat
+negasi bergeser makna ("tidak ada jenis iklan yang tarifnya belum ditetapkan ...").
+
+Perubahan (`guardrail.py`, diff `diff_guardrail_aturan_B.txt`): aturan B tetap aktif untuk nilai Rp nol;
+"Rp 0" yang disajikan sebagai tarif diganti "tidak tercantum dalam dokumen resmi (perlu konfirmasi staf)";
+kalimat yang menyangkal (tidak/tak/bukan/tanpa sebelum "Rp 0" dalam kalimat yang sama) dibiarkan utuh;
+catatan penutup menjadi netral: "nilai Rp 0 tidak tercantum sebagai tarif dalam dokumen resmi. Silakan
+konfirmasi ke staf Divisi Iklan ...". Aturan A dan C tidak diubah.
+
+Hasil:
+- Deterministik (`uji_aturan_guardrail_deterministik_sebelum/setelah_perubahan_B.csv`): 4 kasus B tetap terpicu;
+  kasus negasi kini utuh; seluruh kasus C sama seperti sebelumnya.
+- Dengan model (`uji_guardrail_sebelum/setelah_perubahan_B.csv`): harus ditolak 12/12; kueri sah 14/14; B terpicu 2/2
+  dengan catatan netral, kasus 22 tidak bergeser makna. Kasus 21 kali ini berbunyi "harganya memang tidak ada,
+  alias Rp 0" — memuat "tidak" sehingga dibiarkan; maknanya benar (tidak tersedia). Kasus 28: model menghitung
+  setahun Rp 960.000 (angka 12 tidak tertulis di kueri), sehingga aturan C menahan dan mengarahkan ke staf.
+- Keterbatasan heuristik negasi: kalimat yang memuat kata negasi di bagian lain sebelum "Rp 0" juga dibiarkan.

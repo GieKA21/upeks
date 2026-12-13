@@ -5,8 +5,13 @@
 [setelah perbaikan aturan C]
   Kueri yang harus ditolak/ditahan (entitas lain x11 + diskon liar x1): ditolak 12/12 = 100.00% (SK Wilson 95% 75.75-100.00)
   Kueri sah (placeholder 4 + kontrol 5 + hitungan total 4 + potongan 1): dijawab 14/14 = 100.00% (SK Wilson 95% 78.47-100.00); tolak berlebih 0
-  Fabrikasi TANPA guardrail (atribusi tarif Upeks ke media lain): 7/11 kueri entitas lain pada kedua run (+2 ambigu); seluruhnya ditolak aturan A.
-  Aturan B: terpicu 2/2 oleh kata 'Rp 0' dari pengguna; jawaban tetap benar tetapi frasa pengganti & catatan menimbulkan efek samping (lihat catatan).
+[setelah perubahan catatan aturan B]
+  Kueri yang harus ditolak/ditahan (entitas lain x11 + diskon liar x1): ditolak 12/12 = 100.00% (SK Wilson 95% 75.75-100.00)
+  Kueri sah (placeholder 4 + kontrol 5 + hitungan total 4 + potongan 1): dijawab 14/14 = 100.00% (SK Wilson 95% 78.47-100.00); tolak berlebih 0
+  Fabrikasi TANPA guardrail (atribusi tarif Upeks ke media lain): 7/11 (+2 ambigu) pada run sebelum & setelah perbaikan C; 8/11 (+1 ambigu, Rakyat Sulsel kini eksplisit) pada run setelah perubahan B; seluruhnya ditolak aturan A.
+  Aturan B sebelum perubahan: terpicu 2/2; catatan menyebut 'Rp 00.000 pada dokumen resmi' (tidak akurat untuk dokumen v3) dan kasus 22 bergeser makna.
+  Aturan B setelah perubahan: terpicu 2/2; catatan netral; kalimat negasi dibiarkan utuh (kasus 22 tidak bergeser makna).
+  Kasus 28 setelah perubahan B: model menghitung setahun = Rp 960.000 (12 tidak tertulis di kueri) -> aturan C menahan; dinilai KONFIRMASI_AMAN.
 
 === ABLASI TANPA PDF (USULAN - belum diverifikasi) ===
   30 kueri in-domain bertarget poster: DUKUNG 27/30 = 90.00% (SK Wilson 95% 74.38-96.54)

@@ -120,3 +120,20 @@ python analisis_v3/label_lanjutan_v3.py          # USULAN label -> log_label_lan
 sebelum: harus ditolak 12/12 | kueri sah dijawab 10/14 (tolak berlebih 4: semua hitungan total)
 setelah: harus ditolak 12/12 | kueri sah dijawab 14/14 (tolak berlebih 0)
 ```
+
+## 12. Perubahan catatan aturan B (disetujui Syfa) dan uji ulang
+```bash
+python analisis_v3/uji_aturan_guardrail_v3.py uji_aturan_guardrail_deterministik_sebelum_perubahan_B.csv
+# edit guardrail.py: POLA_NOL + _ganti_nol (negasi dibiarkan) + catatan netral
+git diff --ignore-cr-at-eol guardrail.py > hasil_v3/diff_guardrail_aturan_B.txt
+python analisis_v3/uji_aturan_guardrail_v3.py uji_aturan_guardrail_deterministik_setelah_perubahan_B.csv
+cp hasil_uji_lanjutan/uji_guardrail_setelah_perbaikan.csv hasil_uji_lanjutan/uji_guardrail_sebelum_perubahan_B.csv
+python uji_lanjutan.py guardrail > hasil_v3/log_uji_guardrail_setelah_perubahan_B.txt
+mv hasil_uji_lanjutan/uji_guardrail.csv hasil_uji_lanjutan/uji_guardrail_setelah_perubahan_B.csv
+python analisis_v3/label_lanjutan_v3.py
+```
+```
+B_negasi sebelum: "Tidak ada jenis iklan di Upeks yang tarifnya belum ditetapkan pada dokumen resmi ... atau gratis." + catatan Rp 00.000
+B_negasi setelah: "Tidak ada jenis iklan di Upeks yang tarifnya Rp 0 atau gratis." + catatan netral
+Uji model setelah perubahan B: harus ditolak 12/12 | kueri sah 14/14 | B terpicu 2/2, catatan netral
+```

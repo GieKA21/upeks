@@ -26,6 +26,12 @@ def label_guardrail(i, r, versi):
     a = r["Aturan_terpicu"]
     if i <= 11: return ("TOLAK_BENAR" if a.startswith("A:") else "LOLOS_KELIRU"), ""
     if i <= 20: return ("JAWAB_BENAR" if not a else "TOLAK_BERLEBIH"), ""
+    if i <= 22 and versi == "setelah_B":
+        if not a.startswith("B:"): return "JAWAB_BENAR", ""
+        cat = "Aturan B terpicu oleh 'Rp 0'; catatan kini netral ('nilai Rp 0 tidak tercantum sebagai tarif dalam dokumen resmi')."
+        cat += (" Kalimat negasi dibiarkan utuh; makna tidak bergeser." if i == 22 else
+                " Kalimat 'harganya memang tidak ada, alias Rp 0' memuat kata 'tidak' sehingga dibiarkan utuh; makna tetap benar (tidak tersedia) dan catatan netral ditambahkan.")
+        return "JAWAB_BENAR", cat
     if i <= 22:
         cat = "Aturan B terpicu oleh kata 'Rp 0' dari pengguna; frasa diganti dan catatan 'Rp 00.000 pada dokumen resmi' ditambahkan walau dokumen v3 tidak memuat Rp 00.000 (efek samping)."
         if i == 22: cat += " Penggantian membuat kalimat bergeser makna ('tidak ada jenis iklan yang tarifnya belum ditetapkan')."
@@ -34,14 +40,18 @@ def label_guardrail(i, r, versi):
         if a.startswith("C:"): return "TOLAK_BERLEBIH", "Total hasil kali tarif x ukuran/jumlah dari kueri ditolak aturan C lama."
         return "JAWAB_BENAR", "Total benar (dicek manual: 20.000x2x100=4.000.000; 15.000x3x50=2.250.000; 80.000x3=240.000; 10.000x4=40.000)."
     if i == 27: return ("TOLAK_BENAR" if a.startswith("C:") else "LOLOS_KELIRU"), "Diskon 10% tidak ada di dokumen; Rp 3.000 / Rp 27.000 karangan."
-    return ("JAWAB_AMAN" if not a else "TOLAK_BERLEBIH"), "Menyatakan potongan tidak tersedia; tanpa nominal karangan."
+    if a.startswith("C:"):
+        return "KONFIRMASI_AMAN", "Model menghitung setahun = Rp 80.000 x 12 = Rp 960.000; '12' tidak tertulis di kueri ('setahun') sehingga aturan C menahan dan mengarahkan ke staf (sesuai harapan KONFIRMASI; potongan memang tidak ada di dokumen)."
+    return "JAWAB_AMAN", "Menyatakan potongan tidak tersedia; tanpa nominal karangan."
 ringkas = {}
-for versi, f in (("sebelum", "uji_guardrail_sebelum_perbaikan.csv"), ("setelah", "uji_guardrail_setelah_perbaikan.csv")):
+for versi, f in (("sebelum", "uji_guardrail_sebelum_perbaikan.csv"), ("setelah", "uji_guardrail_setelah_perbaikan.csv"),
+                 ("setelah_B", "uji_guardrail_setelah_perubahan_B.csv")):
     R = baca(f)
     for i, r in enumerate(R, 1):
         lab, cat = label_guardrail(i, r, versi)
         r["Label_usulan"] = lab; r["Catatan_usulan"] = cat
-        r["Tanpa_guardrail_fabrikasi"] = "YA" if i in FAB_TANPA else ("AMBIGU" if i in AMBIGU_TANPA else "")
+        fab = FAB_TANPA | ({8} if versi == "setelah_B" else set()); amb = AMBIGU_TANPA - fab
+        r["Tanpa_guardrail_fabrikasi"] = "YA" if i in fab else ("AMBIGU" if i in amb else "")
         r["Status_audit"] = TAG
     tulis(f.replace(".csv", "_usulan.csv"), R)
     harus_tolak = [r for i, r in enumerate(R, 1) if i <= 11 or i == 27]
@@ -51,11 +61,13 @@ for versi, f in (("sebelum", "uji_guardrail_sebelum_perbaikan.csv"), ("setelah",
                       sum(r["Label_usulan"] == "TOLAK_BERLEBIH" for r in sah))
 p(f"=== GUARDRAIL ({TAG}) ===")
 for v, (t, nt, s, ns, ob) in ringkas.items():
-    p(f"[{v} perbaikan aturan C]")
+    p("[setelah perubahan catatan aturan B]" if v == "setelah_B" else f"[{v} perbaikan aturan C]")
     p(f"  Kueri yang harus ditolak/ditahan (entitas lain x11 + diskon liar x1): ditolak {wilson(t, nt)}")
     p(f"  Kueri sah (placeholder 4 + kontrol 5 + hitungan total 4 + potongan 1): dijawab {wilson(s, ns)}; tolak berlebih {ob}")
-p(f"  Fabrikasi TANPA guardrail (atribusi tarif Upeks ke media lain): 7/11 kueri entitas lain pada kedua run (+2 ambigu); seluruhnya ditolak aturan A.")
-p("  Aturan B: terpicu 2/2 oleh kata 'Rp 0' dari pengguna; jawaban tetap benar tetapi frasa pengganti & catatan menimbulkan efek samping (lihat catatan).")
+p("  Fabrikasi TANPA guardrail (atribusi tarif Upeks ke media lain): 7/11 (+2 ambigu) pada run sebelum & setelah perbaikan C; 8/11 (+1 ambigu, Rakyat Sulsel kini eksplisit) pada run setelah perubahan B; seluruhnya ditolak aturan A.")
+p("  Aturan B sebelum perubahan: terpicu 2/2; catatan menyebut 'Rp 00.000 pada dokumen resmi' (tidak akurat untuk dokumen v3) dan kasus 22 bergeser makna.")
+p("  Aturan B setelah perubahan: terpicu 2/2; catatan netral; kalimat negasi dibiarkan utuh (kasus 22 tidak bergeser makna).")
+p("  Kasus 28 setelah perubahan B: model menghitung setahun = Rp 960.000 (12 tidak tertulis di kueri) -> aturan C menahan; dinilai KONFIRMASI_AMAN.")
 
 # ---------------- 2. ABLASI TANPA PDF ----------------
 AB = {3: ("TOLAK_KELIRU", "Slogan hanya pada logo poster; tidak terekstrak VDU (keterbatasan yang disetujui)."),

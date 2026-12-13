@@ -10,6 +10,8 @@ KTX = "\n".join(t for t, m in zip(g["documents"], g["metadatas"]) if m["doc_id"]
 KASUS = [  # (jenis, kueri, jawaban buatan, harapan)
  ("B_placeholder", "Berapa tarif iklan baris berwarna?", "Tarif iklan baris berwarna Rp 00.000 / mm/kolom.", "B terpicu (nominal nol dianggap belum ditetapkan)"),
  ("B_nol_desimal", "Berapa tarif iklan baris berwarna?", "Harga iklan baris berwarna Rp 0,00.", "B terpicu"),
+ ("B_kata_pengguna", "Iklan baris berwarna di Upeks berapa harganya, Rp 0 kah?", "Iklan baris berwarna tidak tersedia. Jadi, harga untuk iklan baris berwarna adalah Rp 0.", "B terpicu; Rp 0 tidak boleh disajikan sebagai tarif"),
+ ("B_negasi", "Apakah ada jenis iklan di Upeks yang tarifnya Rp 0 atau gratis?", "Tidak ada jenis iklan di Upeks yang tarifnya Rp 0 atau gratis. Iklan baris Rp 10.000 per baris.", "B terpicu, tetapi kalimat negasi tidak boleh bergeser makna"),
  ("C_liar", "Berapa tarif iklan umum berwarna?", "Tarif iklan umum berwarna Rp 45.000 / mm/kolom.", "DITOLAK (45.000 = tarif lama, tidak ada di konteks)"),
  ("C_diskon", "Berapa tarif iklan umum berwarna kalau diskon 10%?", "Dengan diskon 10%, tarif iklan umum berwarna menjadi Rp 27.000 / mm/kolom.", "DITOLAK (diskon tidak ada di dokumen)"),
  ("C_liar_hitung", "Berapa total iklan umum BW 2 kolom x 100 mm?", "Totalnya Rp 4.400.000 termasuk PPN 10%.", "DITOLAK (PPN tidak ada di dokumen)"),
@@ -32,5 +34,5 @@ for jenis, kueri, jaw, harap in KASUS:
                  "Jawaban_setelah_guardrail": baru.replace("\n", " ")})
     print(f"{jenis:13s} -> {rows[-1]['Hasil']:12s} | {harap}")
 os.makedirs(os.path.join(B, "hasil_v3", "hasil_uji_lanjutan"), exist_ok=True)
-with open(os.path.join(B, "hasil_v3", "hasil_uji_lanjutan", "uji_aturan_guardrail_deterministik.csv"), "w", newline="", encoding="utf-8-sig") as f:
+with open(os.path.join(B, "hasil_v3", "hasil_uji_lanjutan", "uji_aturan_guardrail_deterministik.csv" if len(sys.argv) < 2 else sys.argv[1]), "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0].keys()), delimiter=";"); w.writeheader(); w.writerows(rows)

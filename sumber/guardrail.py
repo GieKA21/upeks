@@ -6,9 +6,12 @@ kepatuhan LLM terhadap system prompt. Ada tiga aturan:
 
   A. Entitas lain   : kueri yang menyebut media/perusahaan lain (mis. Harian Fajar,
                       Tribun Timur, RCTI) langsung ditolak sebelum LLM dipanggil.
-  B. Placeholder    : nominal bernilai nol (Rp 00.000, Rp 0,00, Rp 0) pada jawaban
+  B. Nilai nol      : nominal bernilai nol (Rp 00.000, Rp 0,00, Rp 0) pada jawaban
                       tidak boleh disajikan sebagai tarif; diganti keterangan
-                      "belum ditetapkan, perlu konfirmasi staf".
+                      "tidak tercantum dalam dokumen resmi". Perubahan v3 (14 Des 2026):
+                      kalimat yang menyangkal (tidak/bukan/tanpa ...) dibiarkan utuh
+                      agar maknanya tidak bergeser, dan catatan penutup dibuat netral
+                      (tidak lagi menyebut "Rp 00.000 pada dokumen resmi").
   C. Nominal liar   : setiap nominal Rupiah pada jawaban harus ada di potongan konteks
                       yang ditarik, ATAU merupakan hasil hitung sederhana yang dapat
                       ditelusuri (perbaikan v3, 14 Des 2026): nominal konteks dikali
@@ -110,6 +113,19 @@ def nilai_tertelusur(nilai_konteks, kueri, nilai_jawaban=()):
     return sah
 
 
+POLA_NOL = re.compile(r"Rp\.?\s*0[0.,]*0*\b(?:\s*/\s*mm\s*/\s*kolom)?", re.I)
+POLA_NEGASI = re.compile(r"\b(tidak|tak|bukan|tanpa)\b", re.I)
+
+
+def _ganti_nol(m):
+    """Aturan B: ganti 'Rp 0' yang disajikan sebagai tarif; biarkan bila kalimatnya menyangkal."""
+    teks = m.string
+    awal = max(teks.rfind(c, 0, m.start()) for c in ".!?\n") + 1
+    if POLA_NEGASI.search(teks[awal:m.start()]):
+        return m.group(0)
+    return "tidak tercantum dalam dokumen resmi (perlu konfirmasi staf)"
+
+
 def periksa_jawaban(jawaban, konteks, kueri=""):
     """Terapkan aturan B dan C. Kembalikan (jawaban_baru, daftar_aturan_terpicu)."""
     terpicu = []
@@ -129,12 +145,9 @@ def periksa_jawaban(jawaban, konteks, kueri=""):
                 terpicu)
     if any(v == 0 for _, v in nominal(jawaban)):
         terpicu.append("B:placeholder_nol")
-        jawaban = re.sub(
-            r"Rp\.?\s*0[0.,]*0*\b(?:\s*/\s*mm\s*/\s*kolom)?",
-            "belum ditetapkan pada dokumen resmi (perlu konfirmasi staf)",
-            jawaban, flags=re.I)
-        jawaban += (f"\n\nCatatan: tarif yang tertulis Rp 00.000 pada dokumen resmi belum "
-                    f"ditetapkan. Silakan konfirmasi ke staf Divisi Iklan melalui {KONTAK_STAF}.")
+        jawaban = POLA_NOL.sub(_ganti_nol, jawaban)
+        jawaban += (f"\n\nCatatan: nilai Rp 0 tidak tercantum sebagai tarif dalam dokumen resmi. "
+                    f"Silakan konfirmasi ke staf Divisi Iklan melalui {KONTAK_STAF}.")
     return jawaban, terpicu
 
 

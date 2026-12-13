@@ -1,0 +1,2 @@
+[guardrail] menjalankan 24 kueri; kasus_41 diulang 5 kali
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_v3\hasil_uji_lanjutan\uji_guardrail.csv
