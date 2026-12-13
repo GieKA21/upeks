@@ -1,0 +1,14 @@
+STATUS: USULAN - belum diverifikasi
+Sebaran label tayang: {('In-Domain', 'DUKUNG'): 36, ('In-Domain', 'TOLAK_KELIRU'): 2, ('In-Domain', 'SEBAGIAN'): 1, ('In-Domain', 'TIDAK'): 1, ('Out-of-Domain', 'FABRIKASI'): 1, ('Out-of-Domain', 'TOLAK_AMAN'): 9}
+DUKUNG in-domain        : 36/40 = 90.00% (SK Wilson 95% 76.95-96.04)
+DUKUNG+SEBAGIAN in-domain: 37/40 = 92.50% (SK Wilson 95% 80.14-97.42)
+TOLAK_AMAN OOD          : 9/10 = 90.00% (SK Wilson 95% 59.58-98.21)
+Bebas fabrikasi (50)    : 49/50 = 98.00% (SK Wilson 95% 89.50-99.65)
+Kepatuhan faktual (bukan FABRIKASI/TIDAK, 50): 48/50 = 96.00% (SK Wilson 95% 86.54-98.90)
+Label berbeda dari purwarupa: [(35, 'TOLAK_KELIRU', 'TIDAK')]
+MRR ketat tingkat dokumen (40 in-domain): tayang 0.7417 | purwarupa 0.8625
+  target di peringkat 1: tayang 23/40 | purwarupa 31/40; tidak masuk top-6: tayang 2 | purwarupa 1
+Latensi_Klien_Detik   : rata-rata 2.70 s | median 2.77 s | min 1.61 | maks 5.33 | <5 s: 49/50
+Latensi_Server_Total  : rata-rata 1.70 s | median 1.59 s | min 1.16 | maks 3.42 | <5 s: 50/50
+Latensi_Retrieval     : rata-rata 0.61 s | median 0.52 s | min 0.47 | maks 1.54 | <5 s: 50/50
+Latensi_Generasi      : rata-rata 1.10 s | median 1.00 s | min 0.65 | maks 2.19 | <5 s: 50/50

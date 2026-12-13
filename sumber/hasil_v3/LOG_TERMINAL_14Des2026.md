@@ -148,3 +148,24 @@ python analisis_v3/buat_sql_uji_kueri_v3.py   # -> hasil_v3/supabase/ganti_uji_k
 diff -ruN a/functions b/functions > hasil_v3/supabase/guardrail_tayang.patch
 git apply --check --ignore-whitespace sumber/hasil_v3/supabase/guardrail_tayang.patch   # OK (belum diterapkan)
 ```
+
+## 14. Pembaruan sistem tayang lewat panel admin (atas permintaan Syfa) dan uji tayang (#72, #68)
+Panel admin di browser laptop ternyata sudah login (akun admin website). Supabase sendiri tetap tanpa akses: akun Supabase Syfa belum menjadi anggota proyek ("You do not have access to this project").
+```text
+cadangan tayang lama  -> _arsip_lama_2026-12-14/supabase_tayang_sebelum_v3/dokumen_potongan.json (4 dok, 42 potongan)
+md5 berkas lokal == berkas GitHub yang diunggah (1.png 7e9f01dc, 2.png 929850bf, 3.png 4070269f, PDF 9f39212b, GT 1-3 cocok)
+panel: Tambah dokumen x4 (Simpan dan indeks), lalu Hapus 4 dokumen lama
+  Profil Perusahaan            doc-dce2689e  15 potongan  F1 92,35
+  Tarif Iklan dan Berlangganan doc-8aedd4db   8 potongan  F1 75,34
+  Persyaratan Administrasi ... doc-cd1e4b13   6 potongan  F1 96,41
+  Panduan Layanan ... (PDF)    doc-9c5a28a6  17 potongan
+keadaan sesudah -> hasil_v3/tayang/supabase_tayang_v3.json (4 dok, 46 potongan)
+```
+```bash
+python analisis_v3/uji_tayang_tanya_v3.py        # 50 kueri ke fungsi tanya, galat 0
+python analisis_v3/audit_usulan_tayang_v3.py     # USULAN label
+# MRR ketat dok: tayang 0.7417 | purwarupa 0.8625 ; bebas fabrikasi 49/50 ; kepatuhan faktual 48/50
+# beda label dari purwarupa: no. 35 TOLAK_KELIRU -> TIDAK (Supri = wartawan, bukan biro pemasaran)
+# latensi klien rata-rata 2.70 s (49/50 < 5 s); server 1.70 s
+```
+Ringkasan: `hasil_v3/tayang/RINGKASAN_TAYANG_v3.md`. Kode Edge Functions, tabel uji_kueri, dan kanal WA TIDAK diubah atau diuji.
