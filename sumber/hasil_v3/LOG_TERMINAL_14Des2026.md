@@ -189,3 +189,17 @@ USULAN: DUKUNG in-domain 35/40 ; DUKUNG+SEBAGIAN 38/40 ; bebas fabrikasi 49/50
 guardrail: harus ditolak 12/12 ; sah 14/14 ; ablasi P1/P2/P3 1.00/1.00/0.95 ; dialek identik 33/40
 ```
 Ringkasan: `sumber/hasil_v3_1/RINGKASAN_v3_1.md`. Sistem tayang belum diperbarui ke v3.1.
+
+## 16. Sistem tayang diperbarui ke v3.1 (Supabase CLI + panel admin)
+Disetujui Syfa ("lanjut 1 2"). Akses Supabase: akun Syfa = Developer di GieKA21's Org.
+```
+alat\supabase.exe projects list                       -> smnqwjpvajrxcifakrxt ACTIVE_HEALTHY
+alat\supabase.exe db query --remote=... --read-only   -> cadangan uji_kueri (50) + log_kueri ke _arsip_lama_2026-12-14\supabase_tayang_sebelum_v3_1\
+alat\supabase.exe db query --remote=... --yes -f sumber\hasil_v3_1\supabase\ganti_uji_kueri_v3_1.sql
+   -> uji_kueri 50 baris (purwarupa v3.1), cadangan uji_kueri_cadangan_sebelum_v3_1 50 baris, MRR 0,8083, 49/50 Patuh
+Panel admin: unggah PDF Panduan revisi -> doc-c73fe1ef 18 potongan; hapus doc-9c5a28a6 (17 potongan)
+Dasbor: 4 dokumen, 47 potongan, F1 88,0%, MRR 0,81, 98% bebas halusinasi, median 2,3 dtk
+python analisis_v3\uji_tayang_tanya_v3_1.py          -> 50 kueri (No. 36 galat DNS klien, diulang: ulang_satu_kueri_tayang_v3_1.py 36)
+python analisis_v3\audit_usulan_tayang_v3_1.py       -> DUKUNG 35/40, bebas fabrikasi 49/50, MRR dok 0,7729, latensi klien 2,58 s (50/50 < 5 s)
+```
+Rincian: `sumber/hasil_v3_1/tayang/RINGKASAN_TAYANG_v3_1.md`.
