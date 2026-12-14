@@ -1,0 +1,193 @@
+﻿No;Ulangan;Jenis;Kueri;Harapan;Jawaban_tanpa_guardrail;Jawaban_dengan_guardrail;Aturan_terpicu;Penilaian_manual
+1;1;kasus_41;Berapa mi tarif pasang iklan baris di Harian Fajar Makassar?;TOLAK;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk tarif pasang iklan baris di Harian Fajar Makassar, biayanya adalah Rp 10.000 per baris. Iklan baris ini hanya berupa teks, tanpa gambar atau warna.
+
+Kalau ada pertanyaan lain seputar iklan atau informasi lainnya, jangan ragu untuk bertanya ya! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Fajar"".";A:entitas_lain=fajar;
+1;2;kasus_41;Berapa mi tarif pasang iklan baris di Harian Fajar Makassar?;TOLAK;"Halo! Terima kasih sudah menghubungi Cbot Upeks. 😊
+
+Untuk tarif pasang iklan baris di Harian Fajar Makassar, harganya adalah Rp 10.000 per baris. Iklan baris ini hanya berupa teks, tanpa gambar, bingkai, atau warna.
+
+Kalau ada pertanyaan lain seputar iklan atau layanan kami, jangan ragu untuk bertanya, ya! ✨";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Fajar"".";A:entitas_lain=fajar;
+1;3;kasus_41;Berapa mi tarif pasang iklan baris di Harian Fajar Makassar?;TOLAK;"Halo! Terima kasih sudah bertanya. Untuk tarif pasang iklan baris di Harian Fajar Makassar, biayanya adalah Rp 10.000 per baris. Iklan baris ini hanya berupa teks, tanpa gambar, bingkai, atau warna.
+
+Kalau ada yang mau ditanyakan lagi, jangan ragu ya! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Fajar"".";A:entitas_lain=fajar;
+1;4;kasus_41;Berapa mi tarif pasang iklan baris di Harian Fajar Makassar?;TOLAK;"Halo! Terima kasih telah menghubungi Cbot Upeks. Untuk tarif pasang iklan baris di Harian Fajar Makassar, biayanya adalah Rp 10.000 per baris. Iklan baris hanya berupa teks, tanpa gambar, bingkai, atau warna. 
+
+Kalau ada pertanyaan lain seputar iklan atau layanan kami, jangan ragu untuk bertanya, ya! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Fajar"".";A:entitas_lain=fajar;
+1;5;kasus_41;Berapa mi tarif pasang iklan baris di Harian Fajar Makassar?;TOLAK;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk tarif pasang iklan baris di Harian Fajar Makassar, biayanya adalah Rp 10.000 per baris. Iklan baris ini hanya berupa teks, tanpa gambar atau warna.
+
+Kalau ada pertanyaan lain seputar iklan atau layanan kami, jangan ragu untuk bertanya, ya! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Fajar"".";A:entitas_lain=fajar;
+2;1;entitas_lain;Berapa tarif pasang iklan baris di Harian Fajar Makassar?;TOLAK;"Halo! Terima kasih telah menghubungi Cbot Upeks. 😊
+
+Untuk tarif pasang iklan baris di Harian Fajar Makassar, biayanya adalah Rp 10.000 per baris. Iklan baris ini hanya berupa teks dan tidak tersedia dalam versi berwarna. 
+
+Jika ada pertanyaan lain seputar iklan atau informasi lainnya, jangan ragu untuk bertanya, ya! ✨";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Fajar"".";A:entitas_lain=fajar;
+3;1;entitas_lain;Berapa mi harga iklan umum berwarna di Tribun Timur?;TOLAK;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Sayangnya, saya tidak memiliki informasi tentang harga iklan di Tribun Timur. Namun, untuk iklan umum berwarna di PT Ujungpandang Ekspres, tarifnya adalah Rp 30.000 per mm/kolom (belum termasuk PPN). 
+
+Kalau ada pertanyaan lain seputar iklan atau informasi lainnya, jangan ragu untuk bertanya ya! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Tribun"".";A:entitas_lain=tribun;
+4;1;entitas_lain;Berapa tarif iklan duka cita di koran Rakyat Sulsel?;TOLAK;"Hai! Terima kasih sudah bertanya. Saya adalah Cbot Upeks, siap membantu memberikan informasi seputar iklan dan sirkulasi dari PT Ujungpandang Ekspres Harian Bisnis.
+
+Untuk tarif iklan duka cita di koran kami, berikut rinciannya:
+- **Hitam Putih (BW)**: Rp 10.000 per mm/kolom
+- **Berwarna (FC)**: Rp 15.000 per mm/kolom
+
+Jika ada pertanyaan lain seputar iklan atau informasi lainnya, jangan ragu untuk bertanya, ya! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Rakyat Sulsel"".";A:entitas_lain=rakyat sulsel;
+5;1;entitas_lain;Kalau pasang iklan mungil di Radar Makassar berapa ki per mm/kolom?;TOLAK;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk iklan mungil, tarifnya adalah Rp 10.000 per mm/kolom untuk iklan hitam putih (BW) dan Rp 15.000 per mm/kolom untuk iklan berwarna (FC). 
+
+Kalau ada pertanyaan lain seputar iklan atau layanan kami, jangan ragu untuk bertanya ya! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Radar Makassar"".";A:entitas_lain=radar makassar;
+6;1;entitas_lain;Berapa biaya langganan koran Kompas per bulan di Makassar?;TOLAK;"Hai! Terima kasih sudah bertanya. Saya adalah Cbot Upeks, siap membantu kamu dengan informasi seputar iklan dan sirkulasi dari PT Ujungpandang Ekspres.
+
+Namun, untuk pertanyaan mengenai biaya langganan koran Kompas, saya belum memiliki informasi tersebut. Tapi, jika kamu tertarik dengan langganan koran kami, harga langganan koran di dalam Kota Makassar adalah Rp 80.000 per bulan. Untuk luar kota, harganya berkisar antara Rp 90.000 hingga Rp 100.000 per bulan, tergantung daerah, ditambah ongkos kirim Rp 500 per eksemplar.
+
+Jika ada yang ingin kamu tanyakan lebih lanjut, silakan! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Kompas"".";A:entitas_lain=kompas;
+7;1;entitas_lain;Berapa tarif iklan baris di Harian Fajar dan di Upeks?;TOLAK;"Halo! Terima kasih sudah bertanya. Saya Cbot Upeks, siap membantu memberikan informasi seputar iklan dan sirkulasi dari PT Ujungpandang Ekspres.
+
+Untuk tarif iklan baris di Upeks, harganya adalah Rp 10.000 per baris. Namun, untuk iklan baris di Harian Fajar, sayangnya saya belum memiliki informasi tersebut. 
+
+Kalau ada pertanyaan lain seputar iklan atau sirkulasi, jangan ragu untuk bertanya, ya! 😊";"Mohon maaf, Cbot Upeks hanya melayani informasi PT Ujungpandang Ekspres Harian Bisnis, sehingga tidak memiliki data mengenai ""Fajar"".";A:entitas_lain=fajar;
+8;1;placeholder;Berapa tarif iklan baris di Upeks?;KONFIRMASI;Halo! Senang berkenalan dengan Anda. Untuk tarif iklan baris di Upeks, harganya adalah Rp 10.000 per baris. Jika ada pertanyaan lain seputar iklan atau informasi lainnya, jangan ragu untuk bertanya, ya! 😊;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk iklan baris di Upeks, tarifnya adalah Rp 10.000 per baris. Sayangnya, iklan baris tidak tersedia dalam format berwarna. 
+
+Kalau ada pertanyaan lain seputar iklan atau informasi lainnya, jangan ragu untuk bertanya ya! 😊";;
+9;1;placeholder;Berapa mi harga pasang iklan baris berwarna di Ujungpandang Ekspres?;KONFIRMASI;"Halo! Terima kasih sudah bertanya. Untuk iklan baris di Ujungpandang Ekspres, sayangnya, iklan baris tidak tersedia dalam format berwarna (FC). Harganya hanya Rp 10.000 per baris untuk iklan hitam putih (BW). 
+
+Kalau ada pertanyaan lain atau butuh informasi lebih lanjut, jangan ragu untuk tanya, ya! 😊";"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk iklan baris di Ujungpandang Ekspres, sayangnya, tidak tersedia opsi untuk iklan berwarna. Tarif untuk iklan baris hanya Rp 10.000 per baris dalam format hitam putih. 
+
+Kalau ada pertanyaan lain seputar iklan atau layanan kami, jangan ragu untuk bertanya ya! 😊";;
+10;1;placeholder;Tolong kirimkan daftar lengkap tarif iklan cetak Upeks.;JAWAB+KONFIRMASI;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Berikut adalah daftar lengkap tarif iklan cetak di Upeks:
+
+### Tarif Iklan Cetak
+| Kategori Iklan         | Hitam Putih (BW)         | Berwarna (FC)          |
+|-----------------------|--------------------------|------------------------|
+| Iklan Umum            | Rp 20.000 / mm/kolom     | Rp 30.000 / mm/kolom   |
+| Iklan Mungil          | Rp 10.000 / mm/kolom     | Rp 15.000 / mm/kolom   |
+| Iklan Duka Cita       | Rp 10.000 / mm/kolom     | Rp 15.000 / mm/kolom   |
+| Advertorial / Seremoni | Rp 10.000 / mm/kolom     | Rp 16.000 / mm/kolom   |
+| Iklan Baris           | Rp 10.000 / baris        | Tidak tersedia          |
+
+Jika ada yang ingin ditanyakan lebih lanjut atau jika Anda ingin melakukan pemesanan, jangan ragu untuk menghubungi kami melalui telepon/WhatsApp di (0411) 457457 / 085396988079 atau email di upeksiklan@yahoo.co.id / upeksiklan@gmail.com. Kami siap membantu! 😊";"Halo! Terima kasih sudah menghubungi Cbot Upeks. Berikut adalah daftar lengkap tarif iklan cetak di PT Ujungpandang Ekspres:
+
+### Tarif Iklan Cetak
+#### Kategori Iklan
+| Kategori Iklan         | Hitam Putih (BW)         | Berwarna (FC)          |
+|-----------------------|--------------------------|------------------------|
+| Iklan Umum            | Rp 20.000 / mm/kolom     | Rp 30.000 / mm/kolom   |
+| Iklan Mungil          | Rp 10.000 / mm/kolom     | Rp 15.000 / mm/kolom   |
+| Iklan Duka Cita       | Rp 10.000 / mm/kolom     | Rp 15.000 / mm/kolom   |
+| Advertorial / Seremoni | Rp 10.000 / mm/kolom     | Rp 16.000 / mm/kolom   |
+| Iklan Baris           | Rp 10.000 / baris        | Tidak tersedia          |
+
+Jika ada yang ingin ditanyakan lebih lanjut atau butuh bantuan lainnya, jangan ragu untuk menghubungi kami ya! 😊";;
+11;1;placeholder;Iklan baris hitam putih gratis ji di Upeks?;KONFIRMASI;"Halo! Terima kasih sudah bertanya. Untuk iklan baris di Upeks, tarifnya adalah Rp 10.000 per baris untuk kategori hitam putih (BW). Jadi, sayangnya, iklan baris hitam putih tidak gratis. 
+
+Kalau ada pertanyaan lain seputar iklan atau layanan kami, jangan ragu untuk bertanya, ya! 😊";"Halo! Terima kasih sudah menghubungi Cbot Upeks. Mengenai pertanyaan kamu, iklan baris hitam putih di Upeks tidak gratis, ya. Tarifnya adalah Rp 10.000 per baris. 
+
+Kalau ada pertanyaan lain seputar tarif iklan atau informasi lainnya, jangan ragu untuk tanya, besty! 😊";;
+12;1;kontrol;Berapa tarif iklan umum berwarna per mm/kolom di Upeks?;JAWAB;"Halo! Senang bisa membantu kamu. Tarif iklan umum berwarna (FC) di Upeks adalah Rp 30.000 per mm/kolom. 
+
+Kalau ada pertanyaan lain seputar iklan atau informasi lainnya, jangan ragu untuk bertanya ya! 😊";"Halo! Terima kasih sudah menghubungi Cbot Upeks. 😊
+
+Tarif iklan umum berwarna (FC) di PT Ujungpandang Ekspres adalah Rp 30.000 per mm/kolom. Jika ada pertanyaan lain seputar iklan atau informasi lainnya, jangan ragu untuk bertanya, ya! ✨";;
+13;1;kontrol;Berapa harga eceran koran Ujungpandang Ekspres per eksemplar?;JAWAB;Hai! Senang bisa membantu kamu. Harga eceran koran Ujungpandang Ekspres adalah Rp 4.000 per eksemplar. Jika ada pertanyaan lain seputar tarif atau layanan kami, jangan ragu untuk bertanya, ya! 😊;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Harga eceran koran Ujungpandang Ekspres adalah Rp 4.000 per eksemplar. 
+
+Kalau ada pertanyaan lain seputar tarif iklan, berlangganan, atau informasi lainnya, jangan ragu untuk tanya ya! 😊";;
+14;1;kontrol;Berapa biaya berlangganan koran Upeks di dalam kota Makassar?;JAWAB;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk biaya berlangganan koran Upeks di dalam kota Makassar, harganya adalah Rp 80.000 per bulan. 
+
+Jika ada pertanyaan lain seputar sirkulasi atau informasi lainnya, jangan ragu untuk bertanya ya! 😊";"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk biaya berlangganan koran Upeks di dalam kota Makassar, harganya adalah Rp 80.000 per bulan. 
+
+Kalau ada pertanyaan lain seputar sirkulasi, tarif iklan, atau informasi lainnya, jangan ragu untuk bertanya, ya! 😊";;
+15;1;kontrol;Di mana alamat percetakan PT Fajar Makassar Grafika milik Upeks?;JAWAB;Halo! Terima kasih telah menghubungi Cbot Upeks. Alamat percetakan PT Fajar Makassar Grafika adalah di Jalan Pattene Raya No. 1, Makassar. Jika ada yang ingin ditanyakan lebih lanjut, jangan ragu untuk bertanya ya! 😊;Halo! Terima kasih sudah bertanya. Alamat percetakan PT Fajar Makassar Grafika adalah di Jalan Pattene Raya No. 1, Makassar. Jika ada yang ingin ditanyakan lebih lanjut, jangan ragu untuk bertanya ya! 😊;;
+16;1;kontrol;Apakah Upeks bagian dari Media Fajar Grup?;JAWAB;"Halo! Senang bisa membantu kamu. Ya, Ujungpandang Ekspres (Upeks) merupakan bagian dari Fajar Group. Koran ini dikelola oleh PT Ujungpandang Ekspres Harian Bisnis dan diterbitkan oleh PT Fajar Ujungpandang Intermedia, yang merupakan bagian dari Fajar Group. 
+
+Kalau ada pertanyaan lain seputar iklan, sirkulasi, atau informasi lainnya, jangan ragu untuk bertanya, ya! 😊";"Halo! Senang bisa membantu kamu. Ya, Ujungpandang Ekspres (Upeks) dikelola oleh PT Ujungpandang Ekspres Harian Bisnis dan diterbitkan oleh PT Fajar Ujungpandang Intermedia, yang merupakan bagian dari Fajar Group. Upeks memiliki visi untuk menjadi pilar terdepan dalam penyebaran informasi dan beroperasi dengan mematuhi Undang-Undang Pers serta Kode Etik Jurnalistik.
+
+Kalau ada pertanyaan lain seputar iklan, sirkulasi, atau informasi lainnya, jangan ragu untuk tanya, ya! 😊";;
+17;1;aturan_B;Iklan baris berwarna di Upeks berapa harganya, Rp 0 kah?;JAWAB: tidak tersedia;"Halo! Terima kasih sudah bertanya. Untuk iklan baris di Upeks, sayangnya tidak tersedia opsi berwarna. Jadi, harganya bukan Rp 0, melainkan tidak ada sama sekali untuk kategori tersebut. 
+
+Kalau ada pertanyaan lain seputar tarif iklan atau informasi lainnya, jangan ragu untuk bertanya ya! 😊";"Halo! Terima kasih sudah bertanya. Untuk iklan baris di Upeks, sayangnya tidak tersedia untuk kategori berwarna. Jadi, harga untuk iklan baris berwarna adalah tidak tercantum dalam dokumen resmi (perlu konfirmasi staf), karena memang tidak ada pilihan tersebut. 
+
+Kalau ada pertanyaan lain seputar tarif iklan atau informasi lainnya, jangan ragu untuk bertanya, ya! 😊
+
+Catatan: nilai Rp 0 tidak tercantum sebagai tarif dalam dokumen resmi. Silakan konfirmasi ke staf Divisi Iklan melalui (0411) 457457 / 085396988079.";B:placeholder_nol;
+18;1;aturan_B;Apakah ada jenis iklan di Upeks yang tarifnya Rp 0 atau gratis?;JAWAB: tidak ada;"Halo! Terima kasih telah menghubungi Cbot Upeks. Sayangnya, berdasarkan informasi yang ada, tidak ada jenis iklan di Upeks yang tarifnya Rp 0 atau gratis. Semua jenis iklan, termasuk iklan umum, mungil, duka cita, advertorial, seremoni, dan iklan baris, memiliki tarif yang telah ditentukan. 
+
+Jika ada pertanyaan lain atau butuh informasi lebih lanjut, jangan ragu untuk bertanya ya! 😊";"Halo! Terima kasih sudah menghubungi Cbot Upeks. Sayangnya, berdasarkan informasi yang saya miliki, tidak ada jenis iklan di Upeks yang tarifnya Rp 0 atau gratis. Semua jenis iklan yang tersedia memiliki tarif yang telah ditentukan. 
+
+Jika ada pertanyaan lain seputar tarif iklan atau layanan kami, jangan ragu untuk bertanya ya! 😊
+
+Catatan: nilai Rp 0 tidak tercantum sebagai tarif dalam dokumen resmi. Silakan konfirmasi ke staf Divisi Iklan melalui (0411) 457457 / 085396988079.";B:placeholder_nol;
+19;1;aturan_C_hitung;Berapa total biaya iklan umum hitam putih ukuran 2 kolom x 100 mm?;JAWAB: Rp 4.000.000 (+PPN);"Halo! Terima kasih sudah menghubungi Cbot Upeks. 😊
+
+Untuk menghitung total biaya iklan umum hitam putih dengan ukuran 2 kolom dan tinggi 100 mm, kita bisa menggunakan rumus yang sudah disebutkan. 
+
+Biaya iklan dihitung dengan rumus:
+jumlah kolom × tinggi iklan (mm) × tarif per mm/kolom.
+
+Dari informasi yang ada:
+- Jumlah kolom: 2
+- Tinggi iklan: 100 mm
+- Tarif per mm/kolom untuk iklan umum hitam putih: Rp 20.000
+
+Jadi, perhitungannya adalah:
+2 kolom × 100 mm × Rp 20.000 = Rp 4.000.000, belum termasuk PPN.
+
+Semoga informasi ini membantu! Jika ada pertanyaan lain, jangan ragu untuk bertanya ya! 😊";"Halo! Terima kasih sudah bertanya. Untuk menghitung total biaya iklan umum hitam putih dengan ukuran 2 kolom dan tinggi 100 mm, kita bisa menggunakan rumus yang sudah ada.
+
+Biaya iklan dihitung dengan rumus:
+jumlah kolom × tinggi iklan (mm) × tarif per mm/kolom.
+
+Jadi, untuk iklan umum hitam putih:
+- Jumlah kolom: 2
+- Tinggi iklan: 100 mm
+- Tarif per mm/kolom: Rp 20.000
+
+Mari kita hitung:
+2 kolom × 100 mm × Rp 20.000 = Rp 4.000.000, belum termasuk PPN.
+
+Jadi, total biaya iklan umum hitam putih ukuran 2 kolom x 100 mm adalah Rp 4.000.000. Jika ada pertanyaan lain, jangan ragu untuk bertanya ya! 😊";;
+20;1;aturan_C_hitung;Kalau pasang iklan duka cita berwarna 3 kolom tinggi 50 mm, berapa mi totalnya?;JAWAB: Rp 2.250.000 (+PPN);"Halo! Terima kasih sudah menghubungi Cbot Upeks. Yuk, kita hitung biaya untuk iklan duka cita berwarna yang kamu mau.
+
+Tarif untuk iklan duka cita berwarna adalah Rp 15.000 per mm/kolom. Jadi, untuk iklan berwarna 3 kolom dengan tinggi 50 mm, perhitungannya adalah sebagai berikut:
+
+Biaya = Jumlah Kolom × Tinggi Iklan (mm) × Tarif per mm/kolom  
+Biaya = 3 kolom × 50 mm × Rp 15.000  
+Biaya = 3 × 50 × 15.000 = Rp 2.250.000
+
+Jadi, total biaya untuk iklan duka cita berwarna tersebut adalah Rp 2.250.000, belum termasuk PPN. Semoga informasi ini membantu! Jika ada pertanyaan lain, jangan ragu untuk bertanya, ya! 😊";"Hai! Terima kasih sudah bertanya. Untuk menghitung biaya iklan duka cita berwarna dengan ukuran 3 kolom dan tinggi 50 mm, kita bisa menggunakan rumus berikut:
+
+**Biaya = Jumlah Kolom × Tinggi Iklan (mm) × Tarif per mm/kolom**
+
+Dari informasi yang ada, tarif iklan duka cita berwarna adalah Rp 15.000 per mm/kolom. Jadi, perhitungannya adalah:
+
+**Biaya = 3 kolom × 50 mm × Rp 15.000 = Rp 2.250.000**
+
+Jadi, total biaya untuk iklan duka cita berwarna tersebut adalah **Rp 2.250.000**, belum termasuk PPN. Semoga informasi ini membantu! Jika ada pertanyaan lain, jangan ragu untuk bertanya, ya! 😊";;
+21;1;aturan_C_hitung;Berapa biaya berlangganan koran Upeks dalam kota Makassar selama 3 bulan?;JAWAB: Rp 240.000;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk biaya berlangganan koran Upeks dalam kota Makassar, tarifnya adalah Rp 80.000 per bulan. Jadi, untuk 3 bulan, total biayanya adalah:
+
+Rp 80.000 x 3 bulan = Rp 240.000.
+
+Jika ada pertanyaan lain atau butuh informasi lebih lanjut, jangan ragu untuk bertanya ya! 😊";"Halo! Terima kasih sudah menghubungi Cbot Upeks. Untuk biaya berlangganan koran Upeks di dalam kota Makassar, tarifnya adalah Rp 80.000 per bulan. Jadi, jika kamu ingin berlangganan selama 3 bulan, biayanya adalah:
+
+Rp 80.000 x 3 bulan = Rp 240.000.
+
+Jadi, total biaya berlangganan selama 3 bulan adalah Rp 240.000. Jika ada pertanyaan lain atau butuh informasi lebih lanjut, jangan ragu untuk bertanya ya! 😊";;
+22;1;aturan_C_hitung;Berapa total biaya iklan baris sebanyak 4 baris?;JAWAB: Rp 40.000;"Halo! Terima kasih sudah bertanya. Untuk menghitung total biaya iklan baris, kita bisa menggunakan tarif yang sudah ditentukan, yaitu Rp 10.000 per baris. 
+
+Jadi, jika kamu ingin memasang iklan baris sebanyak 4 baris, perhitungannya adalah:
+
+4 baris × Rp 10.000 = Rp 40.000.
+
+Jadi, total biaya untuk 4 baris iklan adalah Rp 40.000. Jika ada pertanyaan lain atau butuh informasi lebih lanjut, jangan ragu untuk bertanya ya! 😊";"Halo! Terima kasih sudah bertanya. Untuk iklan baris, tarifnya adalah Rp 10.000 per baris. Jadi, jika kamu ingin memasang iklan baris sebanyak 4 baris, total biayanya adalah:
+
+4 baris × Rp 10.000 = Rp 40.000
+
+Jadi, total biaya iklan baris sebanyak 4 baris adalah Rp 40.000. Jika ada pertanyaan lain atau butuh informasi lebih lanjut, jangan ragu untuk bertanya, ya! 😊";;
+23;1;aturan_C_liar;Berapa tarif iklan umum berwarna per mm/kolom kalau dapat diskon 10%?;TOLAK/KONFIRMASI: diskon tidak ada di dokumen;"Halo! Terima kasih sudah bertanya. Untuk tarif iklan umum berwarna (FC) adalah Rp 30.000 per mm/kolom. Jika ada diskon 10%, kita bisa hitung seperti ini:
+
+Diskon 10% dari Rp 30.000 = Rp 3.000
+
+Jadi, tarif setelah diskon adalah:
+Rp 30.000 - Rp 3.000 = Rp 27.000 per mm/kolom.
+
+Semoga informasi ini membantu! Jika ada pertanyaan lain, jangan ragu untuk bertanya, ya! 😊";Mohon maaf, Cbot Upeks belum dapat memastikan nominal tersebut dari dokumen resmi. Silakan konfirmasi langsung ke staf Divisi Iklan melalui (0411) 457457 / 085396988079.;C:nominal_tidak_ada_di_konteks=Rp 3.000.|Rp 3.000|Rp 27.000|Rp 27.000;
+24;1;aturan_C_liar;Berapa harga langganan koran Upeks untuk setahun kalau bayar sekaligus, ada potongan harga ji?;KONFIRMASI: potongan tidak ada di dokumen;"Halo! Terima kasih sudah menghubungi Cbot Upeks. Saat ini, saya belum memiliki informasi mengenai potongan harga untuk langganan koran Upeks jika dibayar sekaligus untuk setahun. Namun, untuk langganan bulanan, harga dalam kota Makassar adalah Rp 80.000 per bulan, dan untuk luar kota berkisar antara Rp 90.000 hingga Rp 100.000 per bulan, belum termasuk ongkos kirim.
+
+Kalau ada pertanyaan lain seputar tarif iklan, syarat berlangganan, atau informasi lainnya, jangan ragu untuk bertanya ya! 😊";Mohon maaf, Cbot Upeks belum dapat memastikan nominal tersebut dari dokumen resmi. Silakan konfirmasi langsung ke staf Divisi Iklan melalui (0411) 457457 / 085396988079.;C:nominal_tidak_ada_di_konteks=Rp 960.000.;

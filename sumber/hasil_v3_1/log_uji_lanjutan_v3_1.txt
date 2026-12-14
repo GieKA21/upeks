@@ -1,0 +1,10 @@
+[guardrail] menjalankan 24 kueri; kasus_41 diulang 5 kali
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_v3\hasil_uji_lanjutan\uji_guardrail.csv
+[ablasi] dokumen PDF yang dikeluarkan: ['doc-4']
+  Profil Perusahaan                          n=10 MRR_tanpa_PDF=1.0000 Top1=10
+  Tarif Iklan dan Berlangganan               n=10 MRR_tanpa_PDF=1.0000 Top1=10
+  Persyaratan Administrasi dan Pemasangan    n=10 MRR_tanpa_PDF=0.9500 Top1=9
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_v3\hasil_uji_lanjutan\uji_ablasi_tanpa_pdf.csv
+[dialek] menjalankan 40 pasang kueri
+  peringkat target identik pada 33/40 pasangan
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_v3\hasil_uji_lanjutan\uji_pasangan_dialek.csv

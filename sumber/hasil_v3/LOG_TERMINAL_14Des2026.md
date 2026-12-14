@@ -169,3 +169,23 @@ python analisis_v3/audit_usulan_tayang_v3.py     # USULAN label
 # latensi klien rata-rata 2.70 s (49/50 < 5 s); server 1.70 s
 ```
 Ringkasan: `hasil_v3/tayang/RINGKASAN_TAYANG_v3.md`. Kode Edge Functions, tabel uji_kueri, dan kanal WA TIDAK diubah atau diuji.
+
+## 15. Revisi PDF Panduan (v3.1): indeks ulang dari nol dan uji ulang purwarupa
+```bash
+A=_arsip_lama_2026-12-14/sebelum_pdf_revisi_14Des
+mv sumber/vector_db $A/sumber/; mv "sumber/data/pdf/Panduan ... .pdf" $A/sumber/data/pdf/; cp -r sumber/hasil_v3 $A/sumber/
+cp "D:/.../project terbaru hasil/data/Panduan Layanan Periklanan dan Sirkulasi Upeks.pdf" sumber/data/pdf/   # md5 3dfffd98
+# kunci_v3.py: kueri 37 -> 8 hingga 12 halaman per edisi (20 = masa sebelumnya); kueri 38 + "berlaku untuk edisi 20 halaman"
+python analisis_v3/indeks_ulang_v3_1.py   # poster dari ekstraksi VDU v3 (tidak diekstrak ulang); PDF diekstrak ulang
+#   doc-1 15 | doc-2 8 | doc-3 6 | doc-4 22 | total 51
+python analisis_v3/uji_50_v3.py; python analisis_v3/mrr_v3.py; python analisis_v3/latensi_v3.py
+python uji_lanjutan.py semua; python analisis_v3/uji_aturan_guardrail_v3.py uji_aturan_guardrail_deterministik_v3_1.csv
+# keluaran dipindah ke sumber/hasil_v3_1/, hasil_v3/ dikembalikan (git checkout) agar v3 tetap utuh
+python analisis_v3/audit_usulan_v3_1.py
+```
+```
+MRR ketat 0.8083 | longgar potongan 0.8321 | longgar dokumen 0.9375 ; latensi mean 2.48 s (0 > 5 s)
+USULAN: DUKUNG in-domain 35/40 ; DUKUNG+SEBAGIAN 38/40 ; bebas fabrikasi 49/50
+guardrail: harus ditolak 12/12 ; sah 14/14 ; ablasi P1/P2/P3 1.00/1.00/0.95 ; dialek identik 33/40
+```
+Ringkasan: `sumber/hasil_v3_1/RINGKASAN_v3_1.md`. Sistem tayang belum diperbarui ke v3.1.

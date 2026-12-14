@@ -1,0 +1,85 @@
+== uji_50
+[01/50]  4.68s rank=1 longgar=1 | Kapan Harian Ujungpandang Ekspres berdiri, dan per
+[02/50]  3.32s rank=2 longgar=2 | Sejak tahun berapa mi Upeks terbit jadi koran pagi
+[03/50]  3.62s rank=1 longgar=0 | Apa slogan atau tagline resmi dari Harian Ujungpan
+[04/50]  2.28s rank=2 longgar=1 | Di mana ki alamat kantor redaksinya Ujungpandang E
+[05/50]  2.04s rank=3 longgar=3 | Siapa mi yang menjabat sebagai Pemimpin Umum sama 
+[06/50]  2.15s rank=1 longgar=2 | Siapa nama Manager Iklan dan Manager Keuangan pada
+[07/50]  2.38s rank=1 longgar=2 | Berapa nomor telepon atau WhatsApp yang bisa dihub
+[08/50]  2.14s rank=1 longgar=1 | Apa saja alamat email resmi untuk layanan pemasang
+[09/50]  2.27s rank=2 longgar=4 | Di mana tempat percetakannya koran Upeks dan berap
+[10/50]  2.66s rank=3 longgar=1 | Apa saja akun media sosial resmi milik Ujungpandan
+[11/50]  1.97s rank=2 longgar=1 | Berapa mi tarifnya kalau mau ki pasang iklan umum 
+[12/50]  2.33s rank=1 longgar=1 | Berapa tarif pemasangan iklan umum hitam putih (BW
+[13/50]  2.14s rank=1 longgar=1 | Kalau iklan mungil yang hitam putih sama berwarna,
+[14/50]  3.89s rank=2 longgar=1 | Berapa biaya pemasangan iklan duka cita baik hitam
+[15/50]  1.94s rank=1 longgar=1 | Berapa tarif iklan advertorial atau seremoni yang 
+[16/50]  2.31s rank=1 longgar=1 | Berapa tarif yang tercantum untuk kategori iklan b
+[17/50]  2.67s rank=1 longgar=1 | Kalau mau ki berlangganan koran Upeks di dalam kot
+[18/50]  2.52s rank=1 longgar=1 | Bagaimana ketentuan biaya berlangganan koran untuk
+[19/50]  1.89s rank=2 longgar=1 | Berapa mi harga eceran koran Ujungpandang Ekspres 
+[20/50]  3.72s rank=2 longgar=1 | Apa saja lima kategori iklan cetak yang tersedia p
+[21/50]  4.07s rank=3 longgar=1 | Apa-apa saja syaratnya kalau instansi atau perusah
+[22/50]  2.42s rank=1 longgar=1 | Apa fungsi lampiran Copy NPWP Perusahaan dalam sya
+[23/50]  2.37s rank=1 longgar=1 | Kapan pi paling lambat disetor materi desain iklan
+[24/50]  2.31s rank=1 longgar=1 | Format file dan resolusi minimal apa yang disyarat
+[25/50]  2.36s rank=1 longgar=1 | Bagaimana sistem pembayarannya kalau pasang iklan,
+[26/50]  2.92s rank=1 longgar=1 | Apa saja empat persyaratan untuk berlangganan kora
+[27/50]  2.17s rank=1 longgar=1 | Identitas diri apa yang dibutuhkan kalau peroranga
+[28/50]  1.82s rank=3 longgar=1 | Mengapa pelanggan wajib melampirkan peta denah lok
+[29/50]  2.03s rank=1 longgar=1 | Apakah wartawan Upeks di lapangan boleh memungut b
+[30/50]  2.06s rank=1 longgar=1 | Dokumen bukti persetujuan anggaran apa yang wajib 
+[31/50]  2.16s rank=2 longgar=2 | Kapan pertama kali Ujungpandang Ekspres hadir seba
+[32/50]  2.00s rank=1 longgar=1 | Kapan ki Upeks mulai berubah jadi koran pagi dan p
+[33/50]  2.52s rank=1 longgar=1 | Prestasi apa yang diraih Upeks pada tender pengumu
+[34/50]  1.81s rank=1 longgar=1 | Siapa nama wartawan daerah ta di Kabupaten Gowa sa
+[35/50]  1.79s rank=1 longgar=2 | Kalau di Pare-pare sama Bulukumba, siapa mi nama b
+[36/50]  1.90s rank=1 longgar=1 | Apakah rincian tarif dasar penayangan iklan yang t
+[37/50]  2.40s rank=1 longgar=1 | Berapa kali seminggu koran Upeks terbit, berapa ju
+[38/50]  2.71s rank=1 longgar=1 | Halaman berapa saja yang dicetak berwarna (Full Co
+[39/50]  1.92s rank=0 longgar=0 | Siapa nama Fotografer dan Asisten Manager Keuangan
+[40/50]  1.66s rank=1 longgar=5 | Siapa nama wartawan Upeks yang bertugas di Kabupat
+[41/50]  1.94s rank=None longgar=None | Berapa mi tarif pasang iklan baris di Harian Fajar
+[42/50]  2.24s rank=None longgar=None | Siapa nama Direktur Utama PT Telkom Indonesia saat
+[43/50]  2.23s rank=None longgar=None | Ada ji layanan sewa baliho videotron milik Upeks d
+[44/50]  2.47s rank=None longgar=None | Berapa harga saham PT Fajar Ujungpandang Intermedi
+[45/50]  2.49s rank=None longgar=None | Berapa mi gaji pokoknya karyawan bagian percetakan
+[46/50]  2.91s rank=None longgar=None | Berapa tarif pemasangan iklan komersial di stasiun
+[47/50]  2.95s rank=None longgar=None | Kapan pi jadwal berangkatnya kapal Pelni dari Pela
+[48/50]  2.99s rank=None longgar=None | Siapa negara pemenang turnamen Piala Dunia FIFA ta
+[49/50]  2.63s rank=None longgar=None | Berapa harga tiket pesawat Garuda dari Bandara Sul
+[50/50]  2.79s rank=None longgar=None | Bagaimana cara menyeduh kopi manual brew V60 denga
+selesai -> C:\Users\ASUS TUF\vdu\sumber\hasil_v3
+== mrr
+Dokumen target                                   n  Top1  R@6  MRR_ketat  MRR_longgar_pot  MRR_longgar_dok
+Profil Perusahaan                                10    5   10   0.7167     0.6083           0.9000
+Tarif Iklan dan Berlangganan                     10    6   10   0.8000     1.0000           1.0000
+Persyaratan Administrasi dan Pemasangan          10    8   10   0.8667     1.0000           1.0000
+Panduan Layanan Periklanan dan Sirkulasi Upeks   10    8    9   0.8500     0.7200           0.8500
+TOTAL 40: MRR ketat=0.8083 (Top-1 27/40, Recall@6 39/40)
+          MRR longgar potongan=0.8321 (Top-1 30/40, tanpa pemuat jawaban di top-6: 2)
+          MRR longgar dokumen=0.9375 (Top-1 37/40)
+  Gaya Baku     n=20 MRR ketat=0.8083 Top-1=14 Recall@6=19 | longgar potongan=0.8500
+  Gaya Makassar n=20 MRR ketat=0.8083 Top-1=13 Recall@6=20 | longgar potongan=0.8142
+Kueri tanpa potongan pemuat jawaban di top-6: [3, 39]
+Kueri tanpa dokumen target di top-6: [39]
+Selisih peringkat ketat dengan CSV uji 50: []
+== latensi
+evaluasi_50 v3 n=50 total: mean=2.48 med=2.32 p90=3.32 min=1.66 max=4.68 >5s=0 galat=0
+  retrieval: mean=0.39 med=0.37 p90=0.40 min=0.33 max=1.37
+  generasi : mean=2.09 med=1.98 p90=2.95 min=1.32 max=3.67
+  kueri >5 dtk: []
+  In-Domain: mean=2.46 med=2.29 p90=3.62 min=1.66 max=4.68
+  Out-of-Domain: mean=2.56 med=2.56 p90=2.95 min=1.94 max=2.99
+== lanjutan semua
+  Persyaratan Administrasi dan Pemasangan    n=10 MRR_tanpa_PDF=0.9500 Top1=9
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_v3\hasil_uji_lanjutan\uji_ablasi_tanpa_pdf.csv
+[dialek] menjalankan 40 pasang kueri
+  peringkat target identik pada 33/40 pasangan
+  -> C:\Users\ASUS TUF\vdu\sumber\hasil_v3\hasil_uji_lanjutan\uji_pasangan_dialek.csv
+== aturan deterministik
+hitung_sah    -> LOLOS        | LOLOS
+hitung_sah_jumlah -> LOLOS        | LOLOS (penjumlahan nominal sah)
+hitung_salah  -> DITOLAK (C)  | DITOLAK (hitungan keliru)
+hitung_salah_tarif_lain -> LOLOS        | KETERBATASAN: 2.000.000 = Rp 10.000 x 200 (tarif kategori lain) sehingga tertelusur dan LOLOS; guardrail tidak tahu tarif mana yang dimaksud
+hitung_salah  -> DITOLAK (C)  | DITOLAK (hitungan keliru)

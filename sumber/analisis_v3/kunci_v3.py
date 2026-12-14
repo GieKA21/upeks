@@ -43,8 +43,8 @@ JAWABAN = {
  34: "Samsofian, 082192145845",
  35: "Pare-pare: Syahruddin; Bulukumba: H. Asparwandi",
  36: "Belum termasuk PPN",
- 37: "6 kali seminggu; 20 halaman; Broadsheet 35 x 58 cm",
- 38: "Sesi I: hlm 1, 3, 10, 12; Sesi II: hlm 13, 15, 18, 20",
+ 37: "6 kali seminggu; 8 hingga 12 halaman per edisi, tergantung banyaknya iklan (20 halaman = jumlah halaman masa sebelumnya); Broadsheet 35 x 58 cm",
+ 38: "Sesi I: hlm 1, 3, 10, 12; Sesi II: hlm 13, 15, 18, 20 (berlaku untuk edisi 20 halaman)",
  39: "Fotografer: Herwin Gunadi; Asisten Manajer Keuangan: Edi",
  40: "Sidrap: Risal; Bone: Randi",
 }

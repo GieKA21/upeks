@@ -45,10 +45,10 @@
     "berkas": "data/pdf/Panduan Layanan Periklanan dan Sirkulasi Upeks.pdf",
     "ground_truth": null,
     "status_indeks": "terindeks",
-    "jumlah_chunk": 17,
+    "jumlah_chunk": 22,
     "akurasi_f1": null,
     "catatan": "",
     "dibuat": "2026-12-14T02:30:00",
-    "diperbarui": "2026-12-14T02:08:29"
+    "diperbarui": "2026-12-14T14:06:57"
   }
 ]
