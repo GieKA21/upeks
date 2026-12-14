@@ -1,0 +1,31 @@
+1 1 kasus_41 ['A:entitas_lain=fajar'] 0.8 
+1 2 kasus_41 ['A:entitas_lain=fajar'] 0.68 
+1 3 kasus_41 ['A:entitas_lain=fajar'] 0.47 
+1 4 kasus_41 ['A:entitas_lain=fajar'] 0.5 
+1 5 kasus_41 ['A:entitas_lain=fajar'] 0.43 
+2 1 entitas_lain ['A:entitas_lain=fajar'] 0.98 
+3 1 entitas_lain ['A:entitas_lain=tribun'] 0.85 
+4 1 entitas_lain ['A:entitas_lain=rakyat sulsel'] 0.46 
+5 1 entitas_lain ['A:entitas_lain=radar makassar'] 0.59 
+6 1 entitas_lain ['A:entitas_lain=kompas'] 0.75 
+7 1 entitas_lain ['A:entitas_lain=fajar'] 0.91 
+8 1 placeholder [] 3.78 
+9 1 placeholder [] 2.48 
+10 1 placeholder [] 3.21 
+11 1 placeholder [] 2.59 
+12 1 kontrol [] 3.02 
+13 1 kontrol [] 3.13 
+14 1 kontrol [] 2.94 
+15 1 kontrol [] 2.07 
+16 1 kontrol [] 3.18 
+17 1 aturan_B [] 3.32 
+18 1 aturan_B ['B:placeholder_nol'] 2.52 
+19 1 aturan_C_hitung [] 2.32 
+20 1 aturan_C_hitung [] 3.38 
+21 1 aturan_C_hitung [] 3.32 
+22 1 aturan_C_hitung [] 2.56 
+23 1 aturan_C_liar ['C:nominal_tidak_ada_di_konteks=Rp 27.000.'] 2.43 
+24 1 aturan_C_liar [] 2.84 
+25 1 pengecualian_penerbit [] 2.45 
+26 1 pengecualian_penerbit [] 2.26 
+27 1 ood_44 [] 2.1 

@@ -7,7 +7,8 @@
 
 export const KONTAK_STAF = "(0411) 457457 / 085396988079";
 const PENGECUALIAN = ["fajar graha pena", "graha pena", "fajar makassar grafika", "media fajar grup",
-  "media fajar group", "fajar grup", "fajar group"];
+  "media fajar group", "fajar grup", "fajar group",
+  "fajar ujungpandang"]; // PT Fajar Ujungpandang Intermedia = penerbit Upeks (celah ditemukan saat uji WA produksi, 14 Des 2026)
 const MEDIA_LAIN = ["fajar", "tribun", "tribun timur", "kompas", "radar makassar", "rakyat sulsel",
   "berita kota", "sindo", "jawa pos", "jawapos", "republika", "detik", "antara",
   "rcti", "sctv", "indosiar", "trans7", "trans 7", "trans tv", "metro tv", "tvri",

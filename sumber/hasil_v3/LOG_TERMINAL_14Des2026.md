@@ -224,3 +224,15 @@ python analisis_v3\uji_tayang_tanya_guardrail_v3_1.py -> 50 kueri, 0 galat
 python analisis_v3\audit_usulan_tayang_guardrail_v3_1.py -> DUKUNG 35/40, TOLAK_AMAN 10/10, bebas fabrikasi 50/50, MRR 0,7729, latensi klien 2,38 s
 ```
 Uji pertama 16.11 WITA terputus (internet laptop), diulang 17.40 WITA. Rincian: `sumber/hasil_v3_1/tayang_guardrail/RINGKASAN_GUARDRAIL_TAYANG_v3_1.md`.
+
+## 19. Pengecualian penerbit "fajar ujungpandang" (tanya v7, wa v7)
+Ditemukan saat uji WA produksi: pertanyaan tentang PT Fajar Ujungpandang Intermedia (penerbit Upeks) ditolak aturan A.
+```
+guardrail.py + guardrail.ts: PENGECUALIAN += "fajar ujungpandang"
+uji kesetaraan TS vs Python -> A 83/83, B/C 17/17; uji deterministik B/C identik; keputusan A purwarupa berubah hanya No. 44
+alat\supabase.exe functions deploy tanya|wa --use-api -> tanya v7, wa v7
+python analisis_v3\uji_guardrail_tayang_v7.py        -> 27 kueri, 0 galat; kueri penerbit dijawab, No. 44 ditolak aman oleh LLM
+python analisis_v3\uji_tayang_tanya_guardrail_v7.py  -> No. 48-50 galat DNS laptop, diulang sekali; No. 47 tertahan di klien
+python analisis_v3\audit_usulan_tayang_guardrail_v7.py -> DUKUNG 35/40, TOLAK_AMAN 10/10, bebas fabrikasi 50/50, label = v6
+```
+Rincian: `sumber/hasil_v3_1/tayang_guardrail_v7/RINGKASAN_GUARDRAIL_TAYANG_v7.md`.
