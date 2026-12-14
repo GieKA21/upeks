@@ -211,4 +211,4 @@ python analisis_v3\pantau_wa_v3_1.py      -> memantau jumlah baris WA (id > 328)
 python analisis_v3\olah_uji_wa_v3_1.py    -> 48 baris WA; 42 cocok kueri uji (41 nomor unik); 6 pesan bukan uji dikecualikan (isi tidak disimpan)
 python analisis_v3\audit_usulan_wa_v3_1.py -> DUKUNG 26/31, bebas fabrikasi 40/41, latensi server rata-rata 2,07 s (40/41 < 5 s)
 ```
-No. 11-19 tidak tercatat terkirim. Rincian: `sumber/hasil_v3_1/wa/RINGKASAN_UJI_WA_v3_1.md`.
+Pembaruan 16.08 WITA: No. 11-19 dikirim ulang -> 50/50 kueri; DUKUNG 35/40, bebas fabrikasi 49/50, latensi server rata-rata 2,04 s (49/50 < 5 s). Stopwatch HP penulis (1 pertanyaan, anekdotal): 5,25 s ujung ke ujung. Rincian: `sumber/hasil_v3_1/wa/RINGKASAN_UJI_WA_v3_1.md`.
