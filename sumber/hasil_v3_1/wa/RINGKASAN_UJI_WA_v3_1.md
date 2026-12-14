@@ -28,12 +28,13 @@ Uji dilakukan penulis dari HP ke nomor chatbot WA (gateway Fonnte, Edge Function
 - **Latensi di atas adalah latensi SERVER** (pencarian + generasi di Edge Function). Waktu antrean dan pengiriman
   Fonnte ke HP tidak termasuk.
 
-## Pengamatan latensi ujung ke ujung (anekdotal, bukan metrik)
-Penulis mengukur SATU pertanyaan dengan stopwatch HP (dari menekan kirim sampai balasan WA muncul): **5,25 detik**.
-Pertanyaan yang diukur tidak dicatat, sehingga selisih terhadap latensi server (perkiraan beban Fonnte dan jaringan)
-**tidak dapat dihitung** untuk pesan itu. Dengan latensi server median 1,79 s, angka ini mengisyaratkan bahwa
-sebagian besar waktu tunggu di WA berasal dari luar Edge Function (antrean/pengiriman Fonnte dan jaringan seluler),
-tetapi satu sampel tidak cukup untuk disimpulkan.
+## Pengamatan latensi ujung ke ujung (1 sampel, anekdotal, bukan metrik)
+Penulis mengukur kueri uji **No. 19** ("Berapa mi harga eceran koran Ujungpandang Ekspres per eksemplar?") dengan
+stopwatch HP, dari menekan kirim sampai balasan WA muncul: **5,20 detik** (percobaan sebelumnya 5,25 detik).
+Latensi server untuk pesan No. 19 di log_kueri (id 385) = **1,575 detik** (pencarian + generasi).
+Perkiraan waktu di luar server (antrean dan pengiriman Fonnte, jaringan seluler, dan ketelitian stopwatch manual)
+= 5,20 - 1,575 = **sekitar 3,63 detik**, kira-kira 70% dari waktu tunggu yang dirasakan pengguna.
+Ini satu sampel saja; untuk dilaporkan sebagai metrik perlu pengukuran berulang (mis. 10-20 pesan).
 
 ## Berkas
 `hasil_uji_wa_kueri_resmi.csv` (51 baris), `audit_uji_wa_usulan.csv`, `log_olah_uji_wa.txt`,

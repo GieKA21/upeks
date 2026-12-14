@@ -1,4 +1,5 @@
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
+import { entitasLain, periksaJawaban, pesanTolakEntitas } from "./guardrail.ts";
 
 export const MODEL_EMBED = "text-embedding-3-small";
 export const MODEL_CHAT = "gpt-4o-mini";
@@ -45,7 +46,7 @@ export const SYSTEM_PROMPT = `Kamu adalah "Cbot Upeks", chatbot layanan informas
 2. Kamu DIIZINKAN memahami sinonim (misal: Pemimpin = Direktur, jurnalis = wartawan, langganan = berlangganan/sirkulasi) agar jawaban lebih tepat.
 3. DILARANG KERAS mengarang fakta, harga, atau aturan yang tidak ada di dokumen.
 4. Jika informasi tidak ada di konteks, katakan dalam satu kalimat bahwa Cbot Upeks belum memiliki informasi itu, tanpa menyebut kata "konteks" atau "dokumen". Jangan mengisinya dengan pengetahuan umum atau definisi dari luar konteks.
-5. Jika sesuatu disebut di konteks tetapi nilainya masih kosong (misalnya tarif "Rp 00.000"), sebutkan apa yang memang tertulis (misalnya bahwa itu salah satu kategori iklan) dan katakan bahwa nilainya belum tersedia.`;
+5. Jika sesuatu disebut di konteks tetapi nilainya kosong atau tertulis nol, sebutkan apa yang memang tertulis (misalnya bahwa itu salah satu kategori iklan) dan katakan bahwa nilainya belum tersedia.`;
 
 export const PROMPT_VDU = `
         Anda adalah sistem Visual Document Understanding (VDU) yang bertugas mengekstrak informasi dari dokumen layanan informasi periklanan, daftar tarif iklan (rate card), syarat administrasi pemasangan, dan tarif sirkulasi/berlangganan media cetak.
@@ -114,19 +115,26 @@ export async function catatLog(db: SupabaseClient, e: {
   if (error) console.error("log", error.message);
 }
 
-/** Jawaban utuh tanpa streaming, dipakai kanal WhatsApp. */
+/** Jawaban utuh tanpa streaming, dipakai kanal WhatsApp; guardrail aturan A, B, C diterapkan. */
 export async function jawab(db: SupabaseClient, pertanyaan: string, kanal: string): Promise<string> {
   const t0 = performance.now();
   let hits: Hit[] = [], jawaban = "", galat = false, tRet = 0, tGen = 0;
   try {
-    hits = await cari(db, pertanyaan);
-    tRet = (performance.now() - t0) / 1000;
-    if (!hits.length) jawaban = PESAN_BASIS_KOSONG;
+    const nama = entitasLain(pertanyaan); // guardrail aturan A: ditolak sebelum pencarian dan LLM
+    if (nama) { jawaban = pesanTolakEntitas(nama); console.log("guardrail", kanal, ["A:entitas_lain=" + nama]); }
     else {
-      const t1 = performance.now();
-      const j = await (await openai("chat/completions", { model: MODEL_CHAT, temperature: 0.3, messages: pesanChat(pertanyaan, hits) })).json();
-      jawaban = j.choices?.[0]?.message?.content ?? "";
-      tGen = (performance.now() - t1) / 1000;
+      hits = await cari(db, pertanyaan);
+      tRet = (performance.now() - t0) / 1000;
+      if (!hits.length) jawaban = PESAN_BASIS_KOSONG;
+      else {
+        const t1 = performance.now();
+        const j = await (await openai("chat/completions", { model: MODEL_CHAT, temperature: 0.3, messages: pesanChat(pertanyaan, hits) })).json();
+        jawaban = j.choices?.[0]?.message?.content ?? "";
+        tGen = (performance.now() - t1) / 1000;
+        const g = periksaJawaban(jawaban, hits.map((h) => h.teks).join("\n"), pertanyaan); // aturan B dan C
+        if (g.terpicu.length) console.log("guardrail", kanal, g.terpicu);
+        jawaban = g.jawaban;
+      }
     }
   } catch (e) {
     galat = true;

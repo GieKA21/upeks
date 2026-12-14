@@ -212,3 +212,15 @@ python analisis_v3\olah_uji_wa_v3_1.py    -> 48 baris WA; 42 cocok kueri uji (41
 python analisis_v3\audit_usulan_wa_v3_1.py -> DUKUNG 26/31, bebas fabrikasi 40/41, latensi server rata-rata 2,07 s (40/41 < 5 s)
 ```
 Pembaruan 16.08 WITA: No. 11-19 dikirim ulang -> 50/50 kueri; DUKUNG 35/40, bebas fabrikasi 49/50, latensi server rata-rata 2,04 s (49/50 < 5 s). Stopwatch HP penulis (1 pertanyaan, anekdotal): 5,25 s ujung ke ujung. Rincian: `sumber/hasil_v3_1/wa/RINGKASAN_UJI_WA_v3_1.md`.
+
+## 18. Guardrail dipasang di sistem tayang (#95, keputusan penulis "pasang")
+```
+alat\supabase.exe functions download tanya|wa   -> cadangan _arsip_lama_2026-12-14\edge_functions_tayang_sebelum_guardrail (identik dengan repo)
+uji kesetaraan TS vs guardrail.py (browser)      -> aturan A 80/80, B/C 17/17
+alat\supabase.exe functions deploy tanya --use-api   -> tanya v6
+alat\supabase.exe functions deploy wa --use-api      -> wa v6 (indeks tetap v4; verify_jwt tidak berubah)
+python analisis_v3\uji_guardrail_tayang_v3_1.py       -> 24 kueri (28 percobaan): A 11/11 ditolak, kontrol 5/5 dijawab, hitungan sah 4/4 lolos, diskon liar ditolak C
+python analisis_v3\uji_tayang_tanya_guardrail_v3_1.py -> 50 kueri, 0 galat
+python analisis_v3\audit_usulan_tayang_guardrail_v3_1.py -> DUKUNG 35/40, TOLAK_AMAN 10/10, bebas fabrikasi 50/50, MRR 0,7729, latensi klien 2,38 s
+```
+Uji pertama 16.11 WITA terputus (internet laptop), diulang 17.40 WITA. Rincian: `sumber/hasil_v3_1/tayang_guardrail/RINGKASAN_GUARDRAIL_TAYANG_v3_1.md`.

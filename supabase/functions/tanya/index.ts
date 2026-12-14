@@ -1,4 +1,5 @@
 import { cari, catatLog, cors, type Hit, json, layanan, MODEL_CHAT, openai, PESAN_BASIS_KOSONG, pesanChat, terlaluSering } from "../_shared/inti.ts";
+import { entitasLain, periksaJawaban, pesanTolakEntitas } from "../_shared/guardrail.ts";
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: cors(req) });
@@ -17,25 +18,28 @@ Deno.serve(async (req) => {
       const t0 = performance.now();
       let hits: Hit[] = [], jawaban = "", galat = false, tRet = 0, tGen = 0;
       try {
-        hits = await cari(db, pertanyaan);
-        tRet = (performance.now() - t0) / 1000;
-        kirim("sumber", hits);
-        if (!hits.length) { jawaban = PESAN_BASIS_KOSONG; kirim("teks", jawaban); }
-        else {
-          const t1 = performance.now();
-          const r = await openai("chat/completions", { model: MODEL_CHAT, temperature: 0.3, stream: true, messages: pesanChat(pertanyaan, hits) });
-          const reader = r.body!.getReader(); const dec = new TextDecoder(); let buf = "";
-          baca: for (;;) {
-            const { value, done } = await reader.read(); if (done) break;
-            buf += dec.decode(value, { stream: true }); let n;
-            while ((n = buf.indexOf("\n")) >= 0) {
-              const baris = buf.slice(0, n).trim(); buf = buf.slice(n + 1);
-              if (!baris.startsWith("data:")) continue;
-              const d = baris.slice(5).trim(); if (d === "[DONE]") break baca;
-              try { const t = JSON.parse(d).choices?.[0]?.delta?.content; if (t) { jawaban += t; kirim("teks", t); } } catch { /* potongan tidak utuh */ }
-            }
+        // Guardrail aturan A: media/perusahaan lain ditolak sebelum pencarian dan LLM.
+        const nama = entitasLain(pertanyaan);
+        if (nama) {
+          jawaban = pesanTolakEntitas(nama); kirim("sumber", []); kirim("guardrail", ["A:entitas_lain=" + nama]); kirim("teks", jawaban);
+          console.log("guardrail", "web", ["A:entitas_lain=" + nama]);
+        } else {
+          hits = await cari(db, pertanyaan);
+          tRet = (performance.now() - t0) / 1000;
+          kirim("sumber", hits);
+          if (!hits.length) { jawaban = PESAN_BASIS_KOSONG; kirim("teks", jawaban); }
+          else {
+            // Guardrail aturan B dan C memeriksa jawaban UTUH, jadi jawaban tidak lagi di-stream per token:
+            // teks dikirim sekali setelah lolos pemeriksaan, agar pengguna tidak pernah melihat nominal liar.
+            const t1 = performance.now();
+            const j = await (await openai("chat/completions", { model: MODEL_CHAT, temperature: 0.3, messages: pesanChat(pertanyaan, hits) })).json();
+            jawaban = j.choices?.[0]?.message?.content ?? "";
+            tGen = (performance.now() - t1) / 1000;
+            const g = periksaJawaban(jawaban, hits.map((h) => h.teks).join("\n"), pertanyaan);
+            if (g.terpicu.length) { kirim("guardrail", g.terpicu); console.log("guardrail", "web", g.terpicu); }
+            jawaban = g.jawaban;
+            kirim("teks", jawaban);
           }
-          tGen = (performance.now() - t1) / 1000;
         }
       } catch (e) {
         galat = true; jawaban = (e as Error).message || "Terjadi gangguan.";
