@@ -203,3 +203,12 @@ python analisis_v3\uji_tayang_tanya_v3_1.py          -> 50 kueri (No. 36 galat D
 python analisis_v3\audit_usulan_tayang_v3_1.py       -> DUKUNG 35/40, bebas fabrikasi 49/50, MRR dok 0,7729, latensi klien 2,58 s (50/50 < 5 s)
 ```
 Rincian: `sumber/hasil_v3_1/tayang/RINGKASAN_TAYANG_v3_1.md`.
+
+## 17. Uji WhatsApp manual v3.1 (sebelum guardrail tayang)
+Penulis mengirim kueri uji dari HP (15.50-16.02 WITA). Saya hanya membaca log tayang:
+```
+python analisis_v3\pantau_wa_v3_1.py      -> memantau jumlah baris WA (id > 328) tiap 90 detik
+python analisis_v3\olah_uji_wa_v3_1.py    -> 48 baris WA; 42 cocok kueri uji (41 nomor unik); 6 pesan bukan uji dikecualikan (isi tidak disimpan)
+python analisis_v3\audit_usulan_wa_v3_1.py -> DUKUNG 26/31, bebas fabrikasi 40/41, latensi server rata-rata 2,07 s (40/41 < 5 s)
+```
+No. 11-19 tidak tercatat terkirim. Rincian: `sumber/hasil_v3_1/wa/RINGKASAN_UJI_WA_v3_1.md`.

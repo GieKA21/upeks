@@ -1,0 +1,12 @@
+STATUS: USULAN - belum diverifikasi
+Kueri resmi terkirim & dijawab: 41/50 (in-domain 31, OOD 10); belum dikirim: [11, 12, 13, 14, 15, 16, 17, 18, 19]
+Ulangan: [24] | galat: 0
+Sebaran label WA: {'DUKUNG': 26, 'TOLAK_KELIRU': 2, 'SEBAGIAN': 3, 'FABRIKASI': 1, 'TOLAK_AMAN': 9}
+[WA] DUKUNG in-domain 26/31 = 83.87% (SK Wilson 95% 67.37-92.91) | DUKUNG+SEBAGIAN 29/31 | TOLAK_AMAN OOD 9/10 | bebas fabrikasi 40/41 = 97.56% (SK Wilson 95% 87.40-99.57) | kepatuhan faktual 40/41
+[Web v3.1, No sama] DUKUNG in-domain 26/31 = 83.87% (SK Wilson 95% 67.37-92.91) | DUKUNG+SEBAGIAN 29/31 | TOLAK_AMAN OOD 9/10 | bebas fabrikasi 40/41 = 97.56% (SK Wilson 95% 87.40-99.57) | kepatuhan faktual 40/41
+[Purwarupa v3.1, No sama] DUKUNG in-domain 26/31 = 83.87% (SK Wilson 95% 67.37-92.91) | DUKUNG+SEBAGIAN 29/31 | TOLAK_AMAN OOD 9/10 | bebas fabrikasi 40/41 = 97.56% (SK Wilson 95% 87.40-99.57) | kepatuhan faktual 40/41
+Label WA berbeda dari web v3.1: []
+MRR ketat tingkat dokumen (31 in-domain terkirim): WA 0.7231 | web v3.1 No sama 0.7231
+Latensi_Retrieval_s    WA: rata-rata 0.80 s | median 0.82 | maks 1.73 | <5 s 41/41  || web v3.1 No sama: rata-rata 0.79 | median 0.80
+Latensi_Generasi_s     WA: rata-rata 1.27 s | median 1.07 | maks 4.46 | <5 s 41/41  || web v3.1 No sama: rata-rata 1.19 | median 1.03
+Latensi_Total_Server_s WA: rata-rata 2.07 s | median 1.80 | maks 5.28 | <5 s 40/41  || web v3.1 No sama: rata-rata 1.98 | median 1.85
