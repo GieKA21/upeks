@@ -42,3 +42,15 @@ Poster tidak berubah. Poster 2 hanya memuat ringkasan jenis iklan yang konsisten
 **Sistem tayang BELUM diperbarui ke v3.1.** Website masih memakai PDF v3 (17 potongan), menunggu keputusan Syfa.
 
 Kaitan komentar dosen: #68 (uji + audit diulang setelah korpus berubah), #72 (F1 VDU tetap karena gambar dan ekstraksi sama), #75 (peringkat potongan per kueri di `mrr_ketat_longgar_v3.csv`), #81 (uji pemicu aturan guardrail diulang, `hasil_uji_lanjutan/`).
+
+**Mengapa pasangan baku–dialek identik turun dari 38/40 ke 33/40.** Dua pasangan yang sudah berbeda di v3 (no. 9 dan 35) tetap berbeda. Ada lima pasangan baru yang berbeda:
+
+| No | Target | Peringkat baku → dialek |
+|---|---|---|
+| 11 | Tarif | 1 → 2 |
+| 14 | Tarif | 2 → 1 |
+| 16 | Tarif | 1 → 4 |
+| 18 | Tarif | 1 → 2 |
+| 28 | Persyaratan | 3 → 2 |
+
+Pada v3, kelimanya berperingkat 1 → 1. Semuanya hanya **perubahan peringkat**: dokumen target tetap masuk top-4 pada kedua gaya bahasa. Dari pembacaan cepat, jawaban baku dan dialek pada kelima pasangan tetap memuat nilai kunci yang sama (Rp 30.000; Rp 10.000/15.000; Rp 10.000 per baris; Rp 90.000–100.000; loper koran), tetapi kolom penilaian jawaban belum diisi (USULAN). Penyebabnya: potongan PDF tentang jenis iklan kini lebih panjang dan lebih mirip kueri tarif, sehingga posisi poster target bergeser 1–3 peringkat tergantung pilihan kata kueri.
